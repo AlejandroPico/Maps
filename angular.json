@@ -1,0 +1,39 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": { "analytics": false, "packageManager": "npm" },
+  "projects": {
+    "maps": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts",
+            "tsConfig": "tsconfig.json",
+            "index": "src/index.html",
+            "baseHref": "./",
+            "assets": [
+              { "glob": "**/*", "input": "public" },
+              { "glob": "maplibre-gl-worker.mjs", "input": "node_modules/maplibre-gl/dist", "output": "/" }
+            ],
+            "styles": ["node_modules/maplibre-gl/dist/maplibre-gl.css", "src/styles.css"],
+            "outputPath": "dist/maps",
+            "optimization": { "scripts": true, "styles": true, "fonts": false },
+            "outputHashing": "all",
+            "allowedCommonJsDependencies": ["lerc"]
+          },
+          "configurations": {
+            "development": { "optimization": false, "sourceMap": true }
+          }
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": { "buildTarget": "maps:build:development" }
+        }
+      }
+    }
+  }
+}
