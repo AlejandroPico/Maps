@@ -1,0 +1,1245 @@
+{
+  "revision": "2026-12-23",
+  "source": "https://centrodedescargas.cnig.es/CentroDescargas/fotoplano-vuelo-historico-cuenca-ebro",
+  "sheetCount": 49,
+  "crs": "EPSG:25830",
+  "resolutionMeters": 0.5,
+  "bounds": [
+    -1.8578674103292352,
+    40.48200687941725,
+    0.9551818226743618,
+    42.64155058553334
+  ],
+  "view": [
+    -0.905499,
+    41.643585,
+    11
+  ],
+  "sheets": [
+    {
+      "code": "0174",
+      "catalogId": "11711877",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0174_COG80.tif",
+      "bytes": 181170304,
+      "sha256": "b20509ea3b3971c228b06fa62d11da7c6b7982303106d6536bf2560c1dbfe469",
+      "width": 55640,
+      "height": 31539,
+      "bounds": [
+        621160.0,
+        4706300.0,
+        648980.0,
+        4722069.5
+      ],
+      "mercatorBounds": [
+        -169812.41170132466,
+        5235377.541960962,
+        -131680.64055423567,
+        5257570.370018921
+      ],
+      "sample": [
+        640585.09765625,
+        4712074.963378906
+      ]
+    },
+    {
+      "code": "0175",
+      "catalogId": "11711878",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0175_COG80.tif",
+      "bytes": 64780555,
+      "sha256": "f78fca1b8d3cce02cefa2c6e423baa18ba8c63cd500fcb0bfac9b5114b9e81df",
+      "width": 55780,
+      "height": 30480,
+      "bounds": [
+        648480.0,
+        4706830.0,
+        676370.0,
+        4722070.0
+      ],
+      "mercatorBounds": [
+        -132800.56904726723,
+        5235228.710164161,
+        -94515.34589007632,
+        5256847.321261223
+      ],
+      "sample": [
+        656242.353515625,
+        4719911.9921875
+      ]
+    },
+    {
+      "code": "0206",
+      "catalogId": "11711873",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0206_COG80.tif",
+      "bytes": 104764196,
+      "sha256": "1e0fcd7a2d09c62356afbbc80eede75a591b471734e60cc255b88226d94337a5",
+      "width": 55057,
+      "height": 38080,
+      "bounds": [
+        594391.5,
+        4687370.0,
+        621920.0,
+        4706410.0
+      ],
+      "mercatorBounds": [
+        -206415.8802538871,
+        5210395.47058979,
+        -168780.50068410454,
+        5236823.07663241
+      ],
+      "sample": [
+        612268.8950195312,
+        4690772.65625
+      ]
+    },
+    {
+      "code": "0207",
+      "catalogId": "11711874",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0207_COG80.tif",
+      "bytes": 284249223,
+      "sha256": "b63b8d1c3e5cb1830306a871842919a7b2eb94c9c13c3c063d2368cc649224e0",
+      "width": 55800,
+      "height": 38300,
+      "bounds": [
+        621480.0,
+        4687790.0,
+        649380.0,
+        4706940.0
+      ],
+      "mercatorBounds": [
+        -169814.2856876697,
+        5210244.336715309,
+        -131578.66686022244,
+        5236972.996204077
+      ],
+      "sample": [
+        635893.18359375,
+        4697346.298828125
+      ]
+    },
+    {
+      "code": "0211",
+      "catalogId": "11711875",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0211_COG80.tif",
+      "bytes": 75356565,
+      "sha256": "92fe38062f312bb3b3b25f0a632b145a4bef6e2e40a78c15da3e335f090c840d",
+      "width": 56360,
+      "height": 39160,
+      "bounds": [
+        731050.4163699999,
+        4690559.950670001,
+        759230.4163699999,
+        4710139.950670001
+      ],
+      "mercatorBounds": [
+        -21770.30951799963,
+        5209657.411804822,
+        17234.867103986602,
+        5237552.289513856
+      ],
+      "sample": [
+        756285.8265262499,
+        4700789.735826251
+      ]
+    },
+    {
+      "code": "0212",
+      "catalogId": "11711876",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0212_COG80.tif",
+      "bytes": 115091025,
+      "sha256": "9c75b0ac7fe4afbb546548320c9226482c4b23020e251c895922a91608d996ab",
+      "width": 58870,
+      "height": 42868,
+      "bounds": [
+        757814.49637,
+        4690656.430670001,
+        787249.49637,
+        4712090.430670001
+      ],
+      "mercatorBounds": [
+        14347.672214709444,
+        5208308.587983092,
+        55237.34869822368,
+        5238924.643178078
+      ],
+      "sample": [
+        762269.9895340624,
+        4696789.401373126
+      ]
+    },
+    {
+      "code": "0244",
+      "catalogId": "11711868",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0244_COG80.tif",
+      "bytes": 311336094,
+      "sha256": "bdc1a5f17e4b0628a3ad027e763643cf5110edb507e28c2f9ef353add57ed51f",
+      "width": 55697,
+      "height": 38080,
+      "bounds": [
+        594391.5,
+        4668860.0,
+        622240.0,
+        4687900.0
+      ],
+      "mercatorBounds": [
+        -206751.24929803342,
+        5185327.491940475,
+        -168785.11232160302,
+        5211690.103170265
+      ],
+      "sample": [
+        608451.7290039062,
+        4678361.40625
+      ]
+    },
+    {
+      "code": "0245",
+      "catalogId": "11711869",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0245_COG80.tif",
+      "bytes": 299970753,
+      "sha256": "da21f9faf8ac84f00e07ac5b8c52d6190c211227e005708753cdeda9c25bea04",
+      "width": 55920,
+      "height": 38280,
+      "bounds": [
+        621810.0,
+        4669290.0,
+        649770.0,
+        4688430.0
+      ],
+      "mercatorBounds": [
+        -169801.06421996577,
+        5185190.757866304,
+        -131587.17348390646,
+        5211835.170840274
+      ],
+      "sample": [
+        634670.5078125,
+        4678093.65234375
+      ]
+    },
+    {
+      "code": "0246",
+      "catalogId": "11711870",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0246_COG80.tif",
+      "bytes": 67831140,
+      "sha256": "6a599d3318a4a74f908f6c9c78f3551001a5f37df1c6cb8aeffcc0a74e606edf",
+      "width": 56080,
+      "height": 38501,
+      "bounds": [
+        649269.9198599999,
+        4669819.75684,
+        677309.9198599999,
+        4689070.25684
+      ],
+      "mercatorBounds": [
+        -132795.73849043928,
+        5185043.158484363,
+        -94376.46732016193,
+        5211982.948138778
+      ],
+      "sample": [
+        652638.0057974999,
+        4674500.786625156
+      ]
+    },
+    {
+      "code": "0247",
+      "catalogId": "11711871",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0247_COG80.tif",
+      "bytes": 70375213,
+      "sha256": "af1c4ab3244dda4d43939e04512467ab4dfe5b0090f2d706e27cbd3d906ef92b",
+      "width": 56221,
+      "height": 38720,
+      "bounds": [
+        676729.7072699998,
+        4670459.708670001,
+        704840.2072699998,
+        4689819.708670001
+      ],
+      "mercatorBounds": [
+        -95791.14648059971,
+        5184899.375157937,
+        -57179.52754316941,
+        5212132.693373076
+      ],
+      "sample": [
+        686090.723383281,
+        4672369.239920001
+      ]
+    },
+    {
+      "code": "0250",
+      "catalogId": "11711872",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0250_COG80.tif",
+      "bytes": 229684811,
+      "sha256": "724cfcb2c644758631c251058343ee963242c862eb5b3aabd1a1f78373d34ef2",
+      "width": 59003,
+      "height": 42866,
+      "bounds": [
+        758503.0,
+        4672146.0,
+        788004.5,
+        4693579.0
+      ],
+      "mercatorBounds": [
+        14358.797812903491,
+        5183249.29622426,
+        55226.58531610788,
+        5213782.401753864
+      ],
+      "sample": [
+        766195.2856445312,
+        4680204.3056640625
+      ]
+    },
+    {
+      "code": "0282",
+      "catalogId": "11711861",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0282_COG80.tif",
+      "bytes": 180012496,
+      "sha256": "7fe4822e126500cdfc505d4dbd48c55ff5fc37aef32a3cead75730e0c2448e3f",
+      "width": 55940,
+      "height": 38080,
+      "bounds": [
+        594590.0,
+        4650360.0,
+        622560.0,
+        4669400.0
+      ],
+      "mercatorBounds": [
+        -206816.85407926832,
+        5160338.254542994,
+        -168788.07615897417,
+        5186632.822905451
+      ],
+      "sample": [
+        615157.783203125,
+        4661200.15625
+      ]
+    },
+    {
+      "code": "0283",
+      "catalogId": "11711862",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0283_COG80.tif",
+      "bytes": 351729322,
+      "sha256": "7b19791daff9cf36c7239608eb6797026cceb593eabad7dd9035546b49854e8b",
+      "width": 56060,
+      "height": 38300,
+      "bounds": [
+        622130.0,
+        4650780.0,
+        650160.0,
+        4669930.0
+      ],
+      "mercatorBounds": [
+        -169800.2011134394,
+        5160188.886175459,
+        -131593.64631409085,
+        5186776.949168377
+      ],
+      "sample": [
+        636117.626953125,
+        4660373.701171875
+      ]
+    },
+    {
+      "code": "0284",
+      "catalogId": "11711863",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0284_COG80.tif",
+      "bytes": 344786735,
+      "sha256": "e6551c35eeabea5dd457f3840641ae97ea935cf2cdd72ec8fb603d9041c8dde1",
+      "width": 56220,
+      "height": 38520,
+      "bounds": [
+        649660.0,
+        4651310.0,
+        677770.0,
+        4670570.0
+      ],
+      "mercatorBounds": [
+        -132797.49525709852,
+        5160042.603507404,
+        -94386.41847913266,
+        5186924.473851133
+      ],
+      "sample": [
+        663742.451171875,
+        4660808.33984375
+      ]
+    },
+    {
+      "code": "0285",
+      "catalogId": "11711864",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0285_COG80.tif",
+      "bytes": 310323951,
+      "sha256": "e22992a277e277290d0cafeabaca1627fc60b53c41988a8ef821990090f8b337",
+      "width": 56360,
+      "height": 38720,
+      "bounds": [
+        677200.0,
+        4651950.0,
+        705380.0,
+        4671310.0
+      ],
+      "mercatorBounds": [
+        -95781.95028276696,
+        5159899.596789956,
+        -57180.35651658261,
+        5187061.2937712325
+      ],
+      "sample": [
+        690106.66015625,
+        4660817.03125
+      ]
+    },
+    {
+      "code": "0286",
+      "catalogId": "11711865",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0286_COG80.tif",
+      "bytes": 201643805,
+      "sha256": "a79d8e25d7bd34233b2bd89506de8c62c553f467b6f537b02e18917b5c544eaa",
+      "width": 56520,
+      "height": 38960,
+      "bounds": [
+        704730.0,
+        4652690.0,
+        732990.0,
+        4672170.0
+      ],
+      "mercatorBounds": [
+        -58780.90627266781,
+        5159746.339637232,
+        -19974.827691864026,
+        5187215.003419426
+      ],
+      "sample": [
+        716293.41796875,
+        4658301.9140625
+      ]
+    },
+    {
+      "code": "0287",
+      "catalogId": "11711866",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0287_COG80.tif",
+      "bytes": 217898015,
+      "sha256": "fba201622f2e8f484a8852dc7c38c250caf2f075688a8a4eb07b98ad48188270",
+      "width": 56660,
+      "height": 39161,
+      "bounds": [
+        732270.0963699999,
+        4653549.890670001,
+        760600.0963699999,
+        4673130.390670001
+      ],
+      "mercatorBounds": [
+        -21766.740202819343,
+        5159609.568564613,
+        17229.379551807353,
+        5187358.277009955
+      ],
+      "sample": [
+        751497.9772293749,
+        4659496.702681719
+      ]
+    },
+    {
+      "code": "0288",
+      "catalogId": "11711867",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0288_COG80.tif",
+      "bytes": 279030648,
+      "sha256": "0dca2284947d8de5095f450f7d86b32a2f68512e09ad0a6fff3e36914322f072",
+      "width": 59134,
+      "height": 42844,
+      "bounds": [
+        759187.5,
+        4653645.5,
+        788754.5,
+        4675067.5
+      ],
+      "mercatorBounds": [
+        14367.908234778299,
+        5158268.9507242935,
+        55212.41498990292,
+        5188706.2372271335
+      ],
+      "sample": [
+        768398.3134765625,
+        4666511.251953125
+      ]
+    },
+    {
+      "code": "0320",
+      "catalogId": "11711854",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0320_COG80.tif",
+      "bytes": 48834915,
+      "sha256": "d7a8f5f21a5a1e3c50dfb605068c63945eafdd37b98bdbe94dfc92a295bb74de",
+      "width": 56080,
+      "height": 38080,
+      "bounds": [
+        594840.0,
+        4631850.0,
+        622880.0,
+        4650890.0
+      ],
+      "mercatorBounds": [
+        -206812.19750353924,
+        5135400.20066628,
+        -168789.86957353598,
+        5161626.318488142
+      ],
+      "sample": [
+        619785.7421875,
+        4647338.59375
+      ]
+    },
+    {
+      "code": "0321",
+      "catalogId": "11711855",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0321_COG80.tif",
+      "bytes": 246181603,
+      "sha256": "7d6571f056818ad589cdaa38cf47b4188a0298318735c11600172e008e604ef1",
+      "width": 56220,
+      "height": 38300,
+      "bounds": [
+        622450.0,
+        4632270.0,
+        650560.0,
+        4651420.0
+      ],
+      "mercatorBounds": [
+        -169797.96164021263,
+        5135251.441224152,
+        -131585.2355607255,
+        5161770.456051232
+      ],
+      "sample": [
+        640430.517578125,
+        4643846.025390625
+      ]
+    },
+    {
+      "code": "0322",
+      "catalogId": "11711856",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0322_COG80.tif",
+      "bytes": 401769391,
+      "sha256": "6c362c01d9d853d4ae26188a746a5ad78ebf908b2b7b573768d060d205a3a9a6",
+      "width": 56380,
+      "height": 38520,
+      "bounds": [
+        650050.0,
+        4632800.0,
+        678240.0,
+        4652060.0
+      ],
+      "mercatorBounds": [
+        -132797.66517228362,
+        5135106.104890987,
+        -94381.30950137292,
+        5161918.093126963
+      ],
+      "sample": [
+        664117.470703125,
+        4642448.80859375
+      ]
+    },
+    {
+      "code": "0323",
+      "catalogId": "11711857",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0323_COG80.tif",
+      "bytes": 232636282,
+      "sha256": "a625db96e8e65af45b5753a3c9c0fb4835cf4e9a8dbd195aaf990fcbe1aa4d8e",
+      "width": 56520,
+      "height": 38720,
+      "bounds": [
+        677660.0,
+        4633440.0,
+        705920.0,
+        4652800.0
+      ],
+      "mercatorBounds": [
+        -95784.59791850083,
+        5134964.149023098,
+        -57178.5868101598,
+        5162055.16489349
+      ],
+      "sample": [
+        686794.82421875,
+        4646012.65625
+      ]
+    },
+    {
+      "code": "0324",
+      "catalogId": "11711858",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0324_COG80.tif",
+      "bytes": 338595661,
+      "sha256": "ae579ec3872ce950ffbe522b20d52200f030976b57c7d669cb259b8cf3a5698f",
+      "width": 56660,
+      "height": 38940,
+      "bounds": [
+        705270.0,
+        4634190.0,
+        733600.0,
+        4653660.0
+      ],
+      "mercatorBounds": [
+        -58772.25438981207,
+        5134825.521011863,
+        -19976.445153376346,
+        5162208.801741294
+      ],
+      "sample": [
+        720071.318359375,
+        4644362.314453125
+      ]
+    },
+    {
+      "code": "0325",
+      "catalogId": "11711859",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0325_COG80.tif",
+      "bytes": 377611696,
+      "sha256": "96bb4551aacf9864541d6cb6df5dccfffd0ab1e7fd3edd31797bc97262add5b3",
+      "width": 56801,
+      "height": 39160,
+      "bounds": [
+        732879.7418,
+        4635039.80817,
+        761280.2418,
+        4654619.80817
+      ],
+      "mercatorBounds": [
+        -21761.519081464456,
+        5134676.454136198,
+        17224.49166400452,
+        5162351.710549276
+      ],
+      "sample": [
+        747052.2569367187,
+        4644848.92926375
+      ]
+    },
+    {
+      "code": "0326",
+      "catalogId": "11711860",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0326_COG80.tif",
+      "bytes": 138989509,
+      "sha256": "cb3391538f70e691706264015b188453d533f528bb3a92dc4ba982510b18fce4",
+      "width": 59286,
+      "height": 42843,
+      "bounds": [
+        759867.5,
+        4635134.5,
+        789510.5,
+        4656556.0
+      ],
+      "mercatorBounds": [
+        14373.361187042838,
+        5133338.858670733,
+        55209.64148552312,
+        5163695.707812497
+      ],
+      "sample": [
+        765107.1318359375,
+        4647330.529785156
+      ]
+    },
+    {
+      "code": "0353",
+      "catalogId": "11711848",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0353_COG80.tif",
+      "bytes": 72157036,
+      "sha256": "c41e1436d1f7f56565c3bcd38eb8a5431ea4bad4f6ee7208285b1125d25e327c",
+      "width": 56360,
+      "height": 37220,
+      "bounds": [
+        622770.0,
+        4614300.0,
+        650950.0,
+        4632910.0
+      ],
+      "mercatorBounds": [
+        -169781.99733442062,
+        5111102.852682487,
+        -131588.56632610297,
+        5136828.69914398
+      ],
+      "sample": [
+        647014.70703125,
+        4629075.322265625
+      ]
+    },
+    {
+      "code": "0354",
+      "catalogId": "11711849",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0354_COG80.tif",
+      "bytes": 304088275,
+      "sha256": "611177fedf1fcde286865b6a999f4433bbf5f68825becbecd852fb390a56a9a0",
+      "width": 56500,
+      "height": 38500,
+      "bounds": [
+        650450.0,
+        4614300.0,
+        678700.0,
+        4633550.0
+      ],
+      "mercatorBounds": [
+        -132782.49659409682,
+        5110247.5289566405,
+        -94387.60939052473,
+        5136976.17717906
+      ],
+      "sample": [
+        665761.279296875,
+        4624770.947265625
+      ]
+    },
+    {
+      "code": "0355",
+      "catalogId": "11711850",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0355_COG80.tif",
+      "bytes": 109354683,
+      "sha256": "34170a335ee9c77021818c638bd1dc57ae5255c725d7adfd5e3d6d250a2ad0db",
+      "width": 56640,
+      "height": 38720,
+      "bounds": [
+        678129.7998599999,
+        4614939.736839999,
+        706449.7998599999,
+        4634299.736839999
+      ],
+      "mercatorBounds": [
+        -95771.81036561393,
+        5110106.33746222,
+        -57187.783132671975,
+        5137126.564101914
+      ],
+      "sample": [
+        682195.2686099999,
+        4627285.518089999
+      ]
+    },
+    {
+      "code": "0356",
+      "catalogId": "11711851",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0356_COG80.tif",
+      "bytes": 188905831,
+      "sha256": "cfea9c6fc2be491da14c7b941d5c82ad02dbda9696579ff04788eee4a3e0cc1e",
+      "width": 56780,
+      "height": 38815,
+      "bounds": [
+        705810.0,
+        4615742.5,
+        734200.0,
+        4635150.0
+      ],
+      "mercatorBounds": [
+        -58759.3223987268,
+        5110039.643401732,
+        -19988.804479845596,
+        5137267.383188807
+      ],
+      "sample": [
+        726187.587890625,
+        4628346.003417969
+      ]
+    },
+    {
+      "code": "0357",
+      "catalogId": "11711852",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0357_COG80.tif",
+      "bytes": 339876936,
+      "sha256": "4f2e4d8cff406468b970e274a1e7e2dd7728208e99d8bf01dc892954e9f76552",
+      "width": 56940,
+      "height": 39160,
+      "bounds": [
+        733490.0,
+        4616530.0,
+        761960.0,
+        4636110.0
+      ],
+      "mercatorBounds": [
+        -21752.86939725804,
+        5109807.939574089,
+        17222.101648510572,
+        5137410.96311824
+      ],
+      "sample": [
+        747752.802734375,
+        4626339.12109375
+      ]
+    },
+    {
+      "code": "0358",
+      "catalogId": "11711853",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0358_COG80.tif",
+      "bytes": 91718041,
+      "sha256": "df4bbb11c01ad92e9f5428ff5b7dea6a0a23bd11b936e3612df289e88dbf134c",
+      "width": 59399,
+      "height": 42860,
+      "bounds": [
+        760553.0,
+        4616624.0,
+        790252.5,
+        4638054.0
+      ],
+      "mercatorBounds": [
+        14389.081883065463,
+        5108474.407493048,
+        55191.9358919085,
+        5138762.534670294
+      ],
+      "sample": [
+        764294.4409179688,
+        4626480.962890625
+      ]
+    },
+    {
+      "code": "0383",
+      "catalogId": "11711843",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0383_COG80.tif",
+      "bytes": 67383794,
+      "sha256": "fb2c2301e7c176b8145ec372ecd034cf49237209aa3269d977ade68eea975715",
+      "width": 56640,
+      "height": 38500,
+      "bounds": [
+        650840.0,
+        4595800.0,
+        679160.0,
+        4615050.0
+      ],
+      "mercatorBounds": [
+        -132779.04646760557,
+        5085452.517920866,
+        -94391.52787032218,
+        5112112.166571144
+      ],
+      "sample": [
+        674430.78125,
+        4612324.169921875
+      ]
+    },
+    {
+      "code": "0384",
+      "catalogId": "11711844",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0384_COG80.tif",
+      "bytes": 196075134,
+      "sha256": "d493fdd0612f4979acedba2f5a93baacb0a2edcaca50c605b4128ce67045413c",
+      "width": 56780,
+      "height": 38720,
+      "bounds": [
+        678590.0,
+        4596430.0,
+        706980.0,
+        4615790.0
+      ],
+      "mercatorBounds": [
+        -95770.19458052241,
+        5085299.416662822,
+        -57194.43730360484,
+        5112249.729363517
+      ],
+      "sample": [
+        691426.494140625,
+        4605107.96875
+      ]
+    },
+    {
+      "code": "0385",
+      "catalogId": "11711845",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0385_COG80.tif",
+      "bytes": 78571538,
+      "sha256": "04d25942f161c7098fea426f3e4aadc3a0b0e8d4c8c2776ea50c5b969846cb32",
+      "width": 56940,
+      "height": 38920,
+      "bounds": [
+        706340.11109,
+        4597179.76723,
+        734810.11109,
+        4616639.76723
+      ],
+      "mercatorBounds": [
+        -58761.72790254039,
+        5085162.483761596,
+        -19984.96574914926,
+        5112390.271656988
+      ],
+      "sample": [
+        727164.359136875,
+        4599555.25551125
+      ]
+    },
+    {
+      "code": "0386",
+      "catalogId": "11711846",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0386_COG80.tif",
+      "bytes": 356490949,
+      "sha256": "cdf2e960e11569ce1286cdc5b6b7276581cff7d6748e479fdde89812ed3640eb",
+      "width": 57080,
+      "height": 39160,
+      "bounds": [
+        734090.1818,
+        4598030.2481700005,
+        762630.1818,
+        4617610.2481700005
+      ],
+      "mercatorBounds": [
+        -21754.62730633955,
+        5085017.003793827,
+        17210.38238711432,
+        5112548.394814711
+      ],
+      "sample": [
+        748443.79508125,
+        4607839.3692637505
+      ]
+    },
+    {
+      "code": "0387",
+      "catalogId": "11711847",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0387_COG80.tif",
+      "bytes": 211630360,
+      "sha256": "104be90985764f35e9d4b08cffc411e7566ea08498584223050f84379e4e6fb0",
+      "width": 59529,
+      "height": 42836,
+      "bounds": [
+        761235.6218,
+        4598124.2481700005,
+        791000.1218,
+        4619542.2481700005
+      ],
+      "mercatorBounds": [
+        14404.336607435338,
+        5083687.672769774,
+        55184.56603366683,
+        5113880.679055974
+      ],
+      "sample": [
+        769868.4894757812,
+        4606511.5704356255
+      ]
+    },
+    {
+      "code": "0412",
+      "catalogId": "11711839",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0412_COG80.tif",
+      "bytes": 56558054,
+      "sha256": "daacd45b9aed5f8728e253320dd55ea7e862ce0fbb52f08a66e9efe3c22b7a8f",
+      "width": 56920,
+      "height": 38720,
+      "bounds": [
+        679049.92936,
+        4577930.198349999,
+        707509.92936,
+        4597290.198349999
+      ],
+      "mercatorBounds": [
+        -95766.61763168995,
+        5060568.866710571,
+        -57198.70956882346,
+        5087449.872180573
+      ],
+      "sample": [
+        704313.73795375,
+        4593716.917099999
+      ]
+    },
+    {
+      "code": "0413",
+      "catalogId": "11711840",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0413_COG80.tif",
+      "bytes": 337353745,
+      "sha256": "defc6ccb05cc221b6cc32c0ab9c08b36ea8d45807623058aeba10cc78a267271",
+      "width": 57080,
+      "height": 38940,
+      "bounds": [
+        706870.0,
+        4578670.0,
+        735410.0,
+        4598140.0
+      ],
+      "mercatorBounds": [
+        -58760.08132232698,
+        5060419.887238891,
+        -19991.668769095846,
+        5087590.862804684
+      ],
+      "sample": [
+        722561.42578125,
+        4588347.958984375
+      ]
+    },
+    {
+      "code": "0414",
+      "catalogId": "11711841",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0414_COG80.tif",
+      "bytes": 382924898,
+      "sha256": "361d39360b21c7b3f3a0162a5f2ee2bcb25d00111417f396e6754c704bcc7684",
+      "width": 57200,
+      "height": 39160,
+      "bounds": [
+        734700.0218,
+        4579520.00817,
+        763300.0218,
+        4599100.00817
+      ],
+      "mercatorBounds": [
+        -21741.371122411656,
+        5060275.165018775,
+        17200.707498696334,
+        5087735.019495963
+      ],
+      "sample": [
+        748972.0921125,
+        4589329.12926375
+      ]
+    },
+    {
+      "code": "0415",
+      "catalogId": "11711842",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0415_COG80.tif",
+      "bytes": 284450424,
+      "sha256": "dbac6e6165846643c4a1c6810589af0757a6a9d67fad4a90f4958edfe91f87af",
+      "width": 59662,
+      "height": 42835,
+      "bounds": [
+        761912.5,
+        4579613.0,
+        791743.5,
+        4601030.5
+      ],
+      "mercatorBounds": [
+        14414.259337293426,
+        5058948.902732503,
+        55174.856250545665,
+        5089062.882530881
+      ],
+      "sample": [
+        774118.7392578125,
+        4591262.948730469
+      ]
+    },
+    {
+      "code": "0441",
+      "catalogId": "11711835",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0441_COG80.tif",
+      "bytes": 144258082,
+      "sha256": "b1a7a89a26b86dd9e54307cc414916b825c158945e7302e8d0734531337e543d",
+      "width": 57220,
+      "height": 38920,
+      "bounds": [
+        707400.0,
+        4560170.0,
+        736010.0,
+        4579630.0
+      ],
+      "mercatorBounds": [
+        -58755.61317204462,
+        5035752.868039195,
+        -19995.994875280274,
+        5062840.883940407
+      ],
+      "sample": [
+        724415.126953125,
+        4575696.19140625
+      ]
+    },
+    {
+      "code": "0442",
+      "catalogId": "11711836",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0442_COG80.tif",
+      "bytes": 198218741,
+      "sha256": "28232e2b9f05399561959895a3ff395e3e47fc7d1db7f13b70e8d77e9b34837c",
+      "width": 57340,
+      "height": 39140,
+      "bounds": [
+        735300.0,
+        4561020.0,
+        763970.0,
+        4580590.0
+      ],
+      "mercatorBounds": [
+        -21738.18983945972,
+        5035609.531613089,
+        17194.229658649365,
+        5062985.562228855
+      ],
+      "sample": [
+        746527.216796875,
+        4575640.166015625
+      ]
+    },
+    {
+      "code": "0443",
+      "catalogId": "11711837",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0443_COG80.tif",
+      "bytes": 148494020,
+      "sha256": "6236ae886995f5dd909029d3f0fd06d39c3545f1945dac5e86ad1a60e462608f",
+      "width": 59792,
+      "height": 42831,
+      "bounds": [
+        762585.7445699999,
+        4561112.36305,
+        792481.7445699999,
+        4582527.86305
+      ],
+      "mercatorBounds": [
+        14422.75335073935,
+        5034287.114079688,
+        55162.138820982735,
+        5064320.650075927
+      ],
+      "sample": [
+        781066.3773824999,
+        4575061.717053906
+      ]
+    },
+    {
+      "code": "0444",
+      "catalogId": "11711838",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0444_COG80.tif",
+      "bytes": 130567671,
+      "sha256": "0a064c05910f29d6bd66cd07fea6a2674980711f1464d3bf623be3aa82baa7e7",
+      "width": 59678,
+      "height": 42618,
+      "bounds": [
+        790547.6645699999,
+        4562281.46305,
+        820386.6645699999,
+        4583590.46305
+      ],
+      "mercatorBounds": [
+        51520.71996643875,
+        5034283.508273171,
+        92273.45751969104,
+        5064314.647765748
+      ],
+      "sample": [
+        799202.1401559374,
+        4568670.001135938
+      ]
+    },
+    {
+      "code": "0471",
+      "catalogId": "11711834",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0471_COG80.tif",
+      "bytes": 173664070,
+      "sha256": "fb5bf26039ef1baf0bab61714cc1c882b81e13725f8daeef81b6a0794306400f",
+      "width": 59158,
+      "height": 41481,
+      "bounds": [
+        791613.0,
+        4543779.5,
+        821192.0,
+        4564520.0
+      ],
+      "mercatorBounds": [
+        51956.26802224408,
+        5009683.449042439,
+        92225.41898064151,
+        5038863.9292143565
+      ],
+      "sample": [
+        803831.6689453125,
+        4551374.897949219
+      ]
+    },
+    {
+      "code": "0497",
+      "catalogId": "11711833",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0497_COG80.tif",
+      "bytes": 136416643,
+      "sha256": "fb24d870f4363413ae3c742a287508d6efcefdc12b0e229e342f90b29362bfc5",
+      "width": 59923,
+      "height": 42613,
+      "bounds": [
+        792041.5,
+        4525267.0,
+        822003.0,
+        4546573.5
+      ],
+      "mercatorBounds": [
+        51553.126065079276,
+        4985130.645869301,
+        92254.08670351632,
+        5015004.014485544
+      ],
+      "sample": [
+        796518.1694335938,
+        4537231.099121094
+      ]
+    },
+    {
+      "code": "0522",
+      "catalogId": "11711831",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0522_COG80.tif",
+      "bytes": 272361308,
+      "sha256": "a5e922f6014085f1040b1ba56646da213162eac30a59e7d768477a476d17243e",
+      "width": 60055,
+      "height": 42610,
+      "bounds": [
+        792771.5,
+        4506764.0,
+        822799.0,
+        4528069.0
+      ],
+      "mercatorBounds": [
+        51552.045821428925,
+        4960652.304673177,
+        92234.04219960207,
+        4990447.601435427
+      ],
+      "sample": [
+        809867.2348632812,
+        4516438.6337890625
+      ]
+    },
+    {
+      "code": "0523",
+      "catalogId": "11711832",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0523_COG80.tif",
+      "bytes": 49960743,
+      "sha256": "592cd8e46badcc213ca5fd4d7acc56eaad56fb9c61d2b9c104f7e491026f4bdc",
+      "width": 25007,
+      "height": 31961,
+      "bounds": [
+        821179.0,
+        4508039.0,
+        833682.5,
+        4524019.5
+      ],
+      "mercatorBounds": [
+        88955.71589376222,
+        4961699.241921105,
+        106330.35411510088,
+        4983528.890159335
+      ],
+      "sample": [
+        825635.8139648438,
+        4514640.319824219
+      ]
+    },
+    {
+      "code": "0547",
+      "catalogId": "11711830",
+      "url": "https://ftpcdd.cnig.es/PUBLICACION_CNIG_DATOS_VARIOS/Vuelo_historico_CSHE_1927/Fotoplanos1927/CHE_1927_h50_0547_COG80.tif",
+      "bytes": 234776393,
+      "sha256": "531a4e95ab3891f6ec0e1c7bd752bc6aca07e236512e364fdc5d28111090a4d2",
+      "width": 60187,
+      "height": 42606,
+      "bounds": [
+        793507.5,
+        4488262.0,
+        823601.0,
+        4509565.0
+      ],
+      "mercatorBounds": [
+        51562.129089307586,
+        4936235.429369958,
+        92225.59260650672,
+        4965952.641014183
+      ],
+      "sample": [
+        807290.5581054688,
+        4501680.3935546875
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+<div class="workspace" [class.expanded]="expanded()">
+  <nav class="rail" aria-label="Menú principal">
+    <button class="rail-brand" type="button" (click)="expanded.set(!expanded())"
+      [attr.aria-expanded]="expanded()" [attr.aria-label]="expanded() ? 'Maps · Contraer menú' : 'Maps · Ampliar menú'">
+      <img src="favicon.svg" width="38" height="38" alt="">
+      <span class="rail-label">Maps</span>
+    </button>
+    <button class="rail-button" type="button" title="Filtros" aria-label="Filtros"
+      [attr.aria-expanded]="panel() === 'filters'" (click)="togglePanel('filters')">
+      <svg [lucideIcon]="icons.SlidersHorizontal"></svg><span class="rail-label">Filtros</span>
+    </button>
+    <button class="rail-button" type="button" title="Buscar" aria-label="Buscar"
+      [attr.aria-expanded]="panel() === 'search'" (click)="togglePanel('search')">
+      <svg [lucideIcon]="icons.Search"></svg><span class="rail-label">Buscar</span>
+    </button>
+    <div class="rail-categories" aria-label="Categorías de mapas">
+      @for (category of categories; track category.id) {
+        <button class="rail-button rail-category" type="button" [title]="category.name"
+          [attr.aria-label]="category.name" [attr.aria-expanded]="panel() === category.id" (click)="togglePanel(category.id)">
+          <svg [lucideIcon]="category.icon"></svg>
+          <span class="rail-label">{{ category.name }}</span><span class="rail-short">{{ category.short }}</span>
+          <svg class="rail-arrow" [lucideIcon]="icons.ChevronRight"></svg>
+        </button>
+      }
+      <button class="rail-button rail-category" type="button" title="Añadir mapa" aria-label="Añadir mapa"
+        [attr.aria-expanded]="panel() === 'custom'" (click)="togglePanel('custom')">
+        <svg [lucideIcon]="icons.Plus"></svg><span class="rail-label">Añadir mapa</span><span class="rail-short">Añadir</span>
+      </button>
+    </div>
+    <div class="rail-bottom">
+      <button class="rail-button" type="button" title="Visualización" aria-label="Visualización"
+        [attr.aria-expanded]="panel() === 'view'" (click)="togglePanel('view')">
+        <svg [lucideIcon]="icons.Eye"></svg><span class="rail-label">Visualización</span>
+      </button>
+      <button class="rail-button" type="button" title="Fuentes" aria-label="Fuentes" (click)="openModal('sources')">
+        <svg [lucideIcon]="icons.Database"></svg><span class="rail-label">Fuentes</span>
+      </button>
+      <button class="rail-button" type="button" title="Acerca de" aria-label="Acerca de" (click)="openModal('about')">
+        <svg [lucideIcon]="icons.Info"></svg><span class="rail-label">Acerca de</span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="map-area" aria-label="Comparador de mapas">
+    <div class="map-grid" [attr.data-layout]="layout()">
+      @for (entry of panes().slice(0, layout()); track $index; let index = $index) {
+        <maps-pane [entry]="entry" [index]="index" [active]="activePane() === index"
+          [terrain]="terrain()" [labels]="labels()" [crosshair]="crosshair()" [opacity]="opacity()[index]"
+          (choose)="choosePane(index)" (activate)="activePane.set(index)" (locate)="locate(entry)" />
+      }
+    </div>
+
+    <div class="viewport-controls" aria-label="Controles del mapa">
+      <button type="button" title="Ampliar" aria-label="Ampliar" (click)="camera.zoomBy(1)"><svg [lucideIcon]="icons.Plus"></svg></button>
+      <button type="button" title="Alejar" aria-label="Alejar" (click)="camera.zoomBy(-1)"><svg [lucideIcon]="icons.Minus"></svg></button>
+      <button type="button" title="Orientar al norte" aria-label="Orientar al norte" (click)="resetNorth()">
+        <svg [lucideIcon]="icons.Compass" [style.transform]="'rotate(' + (-camera.position().bearing) + 'deg)'"></svg>
+      </button>
+      <button type="button" title="Vista general" aria-label="Vista general" (click)="resetCamera()"><svg [lucideIcon]="icons.LocateFixed"></svg></button>
+    </div>
+
+    <div class="map-dock">
+      <div class="layout-control" role="group" aria-label="Distribución de mapas">
+        @for (option of layouts; track option.count) {
+          <button type="button" [title]="option.title" [attr.aria-label]="option.title"
+            [attr.aria-pressed]="layout() === option.count" (click)="setLayout(option.count)">
+            <svg [lucideIcon]="option.icon"></svg><span>{{ option.count }}</span>
+          </button>
+        }
+        <button class="share-button" type="button" title="Compartir vista" aria-label="Compartir vista" (click)="share()">
+          <svg [lucideIcon]="icons.Link2"></svg>
+        </button>
+      </div>
+      <div class="coordinates" aria-label="Coordenadas y zoom compartidos"><svg [lucideIcon]="icons.Crosshair"></svg>{{ coordinates() }}</div>
+    </div>
+  </main>
+
+  @if (panel()) {
+    <aside class="drawer" aria-labelledby="drawer-title">
+      <header class="drawer-heading">
+        <h1 id="drawer-title">{{ title() }}</h1>
+        <button class="icon-button" type="button" aria-label="Cerrar panel" (click)="closeDrawer()"><svg [lucideIcon]="icons.X"></svg></button>
+      </header>
+      <div class="drawer-body">
+        @switch (panel()) {
+          @case ('search') {
+            <form class="search-form" (submit)="submitSearch($event)">
+              <label for="place-query">Lugar o coordenadas</label>
+              <div class="search-row">
+                <input id="place-query" #placeQuery type="search" placeholder="Madrid o 40.42, -3.70"
+                  [value]="searchQuery()" (input)="changeSearch(placeQuery.value)">
+                <button class="icon-button" type="submit" aria-label="Buscar lugares"><svg [lucideIcon]="icons.Search"></svg></button>
+              </div>
+            </form>
+            @if (searchStatus()) { <p class="panel-note" role="status">{{ searchStatus() }}</p> }
+            <div class="result-list">
+              @for (place of remotePlaces().length ? remotePlaces() : localPlaces(); track $index) {
+                <button type="button" class="result" (click)="selectPlace(place)">
+                  <svg [lucideIcon]="icons.MapPin"></svg><span><strong>{{ place.name }}</strong><small>{{ place.detail }}</small></span>
+                  <svg [lucideIcon]="icons.ChevronRight"></svg>
+                </button>
+              }
+            </div>
+          }
+          @case ('view') {
+            <div class="action-grid">
+              <button type="button" (click)="resetCamera()"><svg [lucideIcon]="icons.LocateFixed"></svg>Vista general</button>
+              <button type="button" [attr.aria-pressed]="terrain()" (click)="toggleTerrain()"><svg [lucideIcon]="icons.Mountain"></svg>Terreno 3D</button>
+              <button type="button" (click)="fullscreen()"><svg [lucideIcon]="icons.Maximize"></svg>Pantalla completa</button>
+              <button type="button" (click)="togglePanel('layers', true)"><svg [lucideIcon]="icons.Layers"></svg>Mapa base</button>
+            </div>
+            <fieldset>
+              <legend>Tema</legend>
+              <div class="option-grid">
+                @for (item of themes; track item[0]) {
+                  <button type="button" [attr.aria-pressed]="theme() === item[0]" (click)="theme.set(item[0])">{{ item[1] }}</button>
+                }
+              </div>
+            </fieldset>
+            <label class="toggle-row"><input type="checkbox" [checked]="crosshair()" (change)="crosshair.set(!crosshair())"> Marcar el centro de los mapas</label>
+            @if (shareUrl()) {
+              <label class="stacked">Enlace de la vista<input #link type="url" readonly [value]="shareUrl()" (focus)="link.select()"></label>
+            }
+          }
+          @case ('custom') {
+            <form class="custom-form" (submit)="addCustom($event)">
+              <label class="stacked">Nombre<input name="name" required maxlength="80"></label>
+              <label class="stacked">Formato
+                <select #format [value]="customFormat()" (change)="customFormat.set($any(format.value))">
+                  <option value="xyz">Teselas XYZ o WMTS compatible</option>
+                  <option value="tms">Teselas TMS</option>
+                  <option value="wms">WMS en EPSG:3857</option>
+                  <option value="style">Estilo vectorial MapLibre</option>
+                  <option value="geojson">GeoJSON</option>
+                </select>
+              </label>
+              <label class="stacked">URL HTTPS<input name="url" type="text" inputmode="url" required
+                [placeholder]="customFormat() === 'xyz' || customFormat() === 'tms' ? 'https://…/{z}/{x}/{y}.png' : 'https://…'"></label>
+              @if (customFormat() === 'wms') { <label class="stacked">Identificador de la capa<input name="layer" required></label> }
+              <label class="stacked">Atribución<input name="credit" required maxlength="140" placeholder="Nombre del proveedor o autor"></label>
+              <p class="panel-note">El proveedor debe permitir el acceso desde el navegador. El mapa se guarda en este dispositivo.</p>
+              @if (customError()) { <p class="form-error" role="alert">{{ customError() }}</p> }
+              <button class="primary-button" type="submit"><svg [lucideIcon]="icons.Plus"></svg>Añadir al mapa {{ drawerPane() + 1 }}</button>
+            </form>
+            @if (customMaps().length) {
+              <div class="result-list saved-maps">
+                @for (entry of customMaps(); track entry.id) {
+                  <div class="saved-map">
+                    <button class="result" type="button" (click)="setMap(entry); closeDrawer()"><svg [lucideIcon]="icons.Layers"></svg><span>{{ entry.name }}</span></button>
+                    <button class="icon-button" type="button" [attr.aria-label]="'Eliminar ' + entry.name" (click)="removeCustom(entry)"><svg [lucideIcon]="icons.X"></svg></button>
+                  </div>
+                }
+              </div>
+            }
+          }
+          @default {
+            <div class="drawer-topline" role="group" aria-label="Mapa que quieres configurar">
+              @for (entry of panes().slice(0, layout()); track $index; let index = $index) {
+                <button type="button" [attr.aria-pressed]="drawerPane() === index"
+                  (click)="drawerPane.set(index); activePane.set(index)">Mapa {{ index + 1 }}</button>
+              }
+            </div>
+            @if (panel() === 'filters') {
+              <div class="filter-options">
+                <label class="toggle-row"><input type="checkbox" [checked]="labels()" (change)="labels.set(!labels())">Mostrar nombres de lugares en todos los mapas</label>
+                <label class="toggle-row"><input type="checkbox" [checked]="onlyHere()" (change)="onlyHere.set(!onlyHere()); resultsLimit.set(16)">Solo mapas que cubren el centro actual</label>
+                <button class="text-button" type="button" (click)="labels.set(false); onlyHere.set(false); country.set(''); mapQuery.set(''); mapYear.set(''); resultsLimit.set(16)">Restablecer filtros</button>
+              </div>
+            }
+            <div class="selected-map">
+              <span><small>Mapa base</small><strong>{{ currentMap().name }}</strong></span>
+              <button class="icon-button" type="button" title="Ficha de la fuente" aria-label="Ficha de la fuente"
+                (click)="openModal('sources', currentMap())"><svg [lucideIcon]="icons.Info"></svg></button>
+            </div>
+            <label class="stacked catalog-search">Buscar mapas<input #mapSearch type="search" [value]="mapQuery()"
+              placeholder="Nombre, lugar o proveedor" (input)="mapQuery.set(mapSearch.value); resultsLimit.set(16)"></label>
+            <div class="field-grid">
+              <label class="stacked">País
+                <select #countrySelect [value]="country()" (change)="country.set(countrySelect.value); resultsLimit.set(16)">
+                  <option value="">Todos</option>
+                  @for (name of countries; track name) { <option [value]="name">{{ name }}</option> }
+                  @if (customMaps().length) { <option value="Mapas propios">Mapas propios</option> }
+                </select>
+              </label>
+              <label class="stacked">Año<input #year type="number" min="1000" max="2100" placeholder="Cualquiera"
+                [value]="mapYear()" (input)="mapYear.set(year.value); resultsLimit.set(16)"></label>
+            </div>
+            <div class="results-heading"><span aria-live="polite">{{ filteredMaps().length }} {{ filteredMaps().length === 1 ? 'mapa' : 'mapas' }}</span></div>
+            <div class="result-list">
+              @for (entry of filteredMaps().slice(0, resultsLimit()); track entry.id) {
+                <div class="catalog-result">
+                  <button class="result" type="button" [class.is-selected]="currentMap().id === entry.id" [attr.aria-pressed]="currentMap().id === entry.id" (click)="setMap(entry)">
+                    <svg [lucideIcon]="currentMap().id === entry.id ? icons.Check : icons.Layers"></svg>
+                    <span><strong>{{ entry.name }}</strong><small>{{ entry.country }}@if (period(entry)) { · {{ period(entry) }} }</small></span>
+                  </button>
+                  @if (entry.view) {
+                    <button class="icon-button" type="button" [title]="'Ir a la cobertura de ' + entry.name"
+                      [attr.aria-label]="'Ir a la cobertura de ' + entry.name" (click)="setMap(entry); locate(entry)">
+                      <svg [lucideIcon]="icons.MapPin"></svg>
+                    </button>
+                  }
+                </div>
+              } @empty {
+                <p class="panel-note">No hay mapas que coincidan con los filtros.</p>
+              }
+            </div>
+            @if (filteredMaps().length > resultsLimit()) {
+              <button class="wide-button" type="button" (click)="resultsLimit.set(resultsLimit() + 16)">Mostrar más mapas</button>
+            }
+            @if (currentMap().source.type === 'tiles' || currentMap().source.type === 'wms') {
+              <label class="slider-label">Opacidad del mapa {{ drawerPane() + 1 }}
+                <input #opacityInput type="range" min="0.15" max="1" step="0.05" [value]="opacity()[drawerPane()]" (input)="setOpacity(opacityInput.valueAsNumber)">
+              </label>
+            }
+          }
+        }
+      </div>
+    </aside>
+  }
+
+  @if (notice()) { <div class="toast" role="status">{{ notice() }}</div> }
+</div>
+
+<dialog #sourceDialog class="modal" aria-labelledby="dialog-title">
+  <header class="dialog-heading">
+    <h2 id="dialog-title">{{ modal() === 'about' ? 'Acerca de Maps' : 'Fuentes' }}</h2>
+    <button class="icon-button" type="button" aria-label="Cerrar ventana" (click)="sourceDialog.close()"><svg [lucideIcon]="icons.X"></svg></button>
+  </header>
+  <div class="dialog-body">
+    @if (modal() === 'about') {
+      <div class="about-brand"><img src="favicon.svg" width="58" height="58" alt=""><div><h3>Maps</h3><span>Versión 0.1.0</span></div></div>
+      <p>Explora cartografía histórica, fotografía aérea e imágenes satelitales. Compara hasta cuatro mapas con el mismo encuadre y zoom.</p>
+      <dl class="source-facts">
+        <div><dt>Autor</dt><dd>Alejandro Pico</dd></div>
+        <div><dt>Catálogo inicial</dt><dd>{{ catalogSize }} mapas de alcance mundial y de {{ countries.length - 1 }} países.</dd></div>
+      </dl>
+      <a class="source-link" href="https://github.com/AlejandroPico/Maps" target="_blank" rel="noopener">Repositorio <svg [lucideIcon]="icons.ArrowUpRight"></svg></a>
+    } @else if (sourceDetails(); as entry) {
+      <button class="text-button" type="button" (click)="sourceDetails.set(null)">Ver todo el catálogo</button>
+      <article class="source-article">
+        <h3>{{ entry.name }}</h3>
+        <dl class="source-facts">
+          <div><dt>Proveedor</dt><dd>{{ entry.provider }}</dd></div>
+          <div><dt>Cobertura</dt><dd>{{ entry.coverage }}</dd></div>
+          @if (period(entry)) { <div><dt>Fecha</dt><dd>{{ period(entry) }}</dd></div> }
+          <div><dt>Atribución</dt><dd>{{ entry.credit }}</dd></div>
+          <div><dt>Uso</dt><dd>{{ entry.license }}</dd></div>
+        </dl>
+        @if (entry.note) { <p>{{ entry.note }}</p> }
+        <a class="source-link" [href]="entry.reference" target="_blank" rel="noopener">Consultar la fuente <svg [lucideIcon]="icons.ArrowUpRight"></svg></a>
+      </article>
+    } @else {
+      <div class="source-filters">
+        <label class="stacked">Buscar en fuentes<input #sourceSearch type="search" placeholder="Mapa o publicador"
+          [value]="sourceQuery()" (input)="sourceQuery.set(sourceSearch.value); sourcePage.set(0)"></label>
+        <label class="stacked">País<select #sourceSelect [value]="sourceCountry()" (change)="sourceCountry.set(sourceSelect.value); sourcePage.set(0)">
+          <option value="">Todos</option>
+          @for (country of countries; track country) { <option [value]="country">{{ country }}</option> }
+        </select></label>
+      </div>
+      <div class="result-list source-list">
+        @for (entry of sourceResults().slice(sourcePage() * perPage, (sourcePage() + 1) * perPage); track entry.id) {
+          <button class="result" type="button" (click)="sourceDetails.set(entry)">
+            <svg [lucideIcon]="icons.Database"></svg><span><strong>{{ entry.name }}</strong><small>{{ entry.provider }} · {{ entry.country }}@if (period(entry)) { · {{ period(entry) }} }</small></span>
+            <svg [lucideIcon]="icons.ChevronRight"></svg>
+          </button>
+        } @empty {
+          <p class="panel-note">No se encontraron fuentes.</p>
+        }
+      </div>
+      <div class="pagination">
+        <button type="button" [disabled]="!sourcePage()" (click)="sourcePage.set(sourcePage() - 1)">Anterior</button>
+        <span>{{ sourceResults().length }} fuentes</span>
+        <button type="button" [disabled]="(sourcePage() + 1) * perPage >= sourceResults().length" (click)="sourcePage.set(sourcePage() + 1)">Siguiente</button>
+      </div>
+    }
+  </div>
+</dialog>
