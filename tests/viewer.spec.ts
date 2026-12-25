@@ -94,6 +94,9 @@ test('organiza dos mapas en vertical en móvil y restaura una vista compartida',
   const second = await panes.last().boundingBox();
   expect(second?.x).toBe(first?.x);
   expect(second?.y).toBeGreaterThan(first?.y ?? 0);
+  await page.evaluate(() => { location.hash = 'lng=2.347&lat=48.8566&z=12&layout=1&maps=es-callejero'; });
+  await expect(panes).toHaveCount(1);
+  await expect(panes.first()).toHaveAttribute('data-center', '2.34700,48.85660,12.000');
   await page.getByRole('button', { name: 'Visualización' }).click();
   await page.getByRole('button', { name: 'Mañana' }).click();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'morning');

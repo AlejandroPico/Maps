@@ -3,7 +3,6 @@ import {
   LucideDynamicIcon,
   LucideArrowUpRight as ArrowUpRight,
   LucideCheck as Check,
-  LucideChevronDown as ChevronDown,
   LucideChevronRight as ChevronRight,
   LucideColumns2 as Columns2,
   LucideCompass as Compass,
@@ -42,7 +41,7 @@ type CustomFormat = 'xyz' | 'tms' | 'wms' | 'style' | 'geojson';
 const OFFICIAL_IDS = new Set(CATALOG.map(entry => entry.id));
 const SETTINGS_KEY = 'maps-custom-v1';
 const icons = {
-  ArrowUpRight, Check, ChevronDown, ChevronRight, Columns2, Compass, Crosshair, Database, Eye,
+  ArrowUpRight, Check, ChevronRight, Columns2, Compass, Crosshair, Database, Eye,
   Globe, Grid2X2, History, Info, Layers, Link2, LocateFixed, MapIcon, MapPin, Maximize, Minus,
   Mountain, Plus, Satellite, Search, SlidersHorizontal, Square, X,
 };
@@ -107,7 +106,7 @@ function sharedView(): { camera: CameraPosition; ids: string[]; layout: Layout; 
   selector: 'maps-app',
   imports: [LucideDynamicIcon, MapPane],
   templateUrl: './app.html',
-  host: { '(document:keydown.escape)': 'closeDrawer()' },
+  host: { '(document:keydown.escape)': 'closeDrawer()', '(window:hashchange)': 'restoreView()' },
 })
 export class App implements OnDestroy {
   readonly camera = inject(Camera);
@@ -230,6 +229,16 @@ export class App implements OnDestroy {
   choosePane(index: number): void {
     this.activePane.set(index);
     this.togglePanel('layers', true);
+  }
+
+  restoreView(): void {
+    const view = sharedView();
+    this.setLayout(view.layout);
+    this.selectedIds.set(view.ids);
+    this.opacity.set([1, 1, 1, 1]);
+    this.labels.set(view.labels);
+    this.terrain.set(view.terrain);
+    this.camera.update(view.camera);
   }
 
   setLayout(count: Layout): void {
