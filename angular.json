@@ -23,7 +23,7 @@
             "outputPath": "dist/maps",
             "optimization": { "scripts": true, "styles": true, "fonts": false },
             "outputHashing": "all",
-            "allowedCommonJsDependencies": ["lerc"]
+            "allowedCommonJsDependencies": ["lerc", "openseadragon"]
           },
           "configurations": {
             "development": { "optimization": false, "sourceMap": true }

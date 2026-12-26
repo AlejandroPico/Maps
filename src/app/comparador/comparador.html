@@ -1,0 +1,227 @@
+  <main class="map-area" [attr.aria-label]="i18n.t('nav.comparar')">
+    <div class="map-grid" [attr.data-layout]="layout()">
+      @for (entry of panes().slice(0, layout()); track $index; let index = $index) {
+        <maps-pane [entry]="entry" [index]="index" [active]="activePane() === index"
+          [terrain]="terrain()" [labels]="labels()" [crosshair]="crosshair()" [opacity]="opacity()[index]"
+          (choose)="choosePane(index)" (activate)="activePane.set(index)" (locate)="locate(entry)" />
+      }
+    </div>
+
+        <div class="map-dock">
+      <div class="layout-control" role="group" [attr.aria-label]="i18n.t('comparador.distribucion')">
+        @for (option of layouts; track option.count) {
+          <button type="button" [title]="i18n.t(option.title)" [attr.aria-label]="i18n.t(option.title)"
+            [attr.aria-pressed]="layout() === option.count" (click)="setLayout(option.count)">
+            <svg [lucideIcon]="option.icon"></svg><span>{{ option.count }}</span>
+          </button>
+        }
+        <button class="share-button" type="button" [title]="i18n.t('comparador.compartir')" [attr.aria-label]="i18n.t('comparador.compartir')" (click)="share()">
+          <svg [lucideIcon]="icons.Link2"></svg>
+        </button>
+      </div>
+      <div class="coordinates" [attr.aria-label]="i18n.t('comparador.coordenadas')"><svg [lucideIcon]="icons.Crosshair"></svg>{{ coordinates() }}</div>
+    </div>
+  </main>
+
+  @if (panel()) {
+    <aside class="drawer" aria-labelledby="drawer-title">
+      <header class="drawer-heading">
+        <h1 id="drawer-title">{{ title() }}</h1>
+        <button class="icon-button" type="button" [attr.aria-label]="i18n.t('comun.cerrar_panel')" (click)="closeDrawer()"><svg [lucideIcon]="icons.X"></svg></button>
+      </header>
+      <div class="drawer-body">
+        @switch (panel()) {
+          @case ('search') {
+            <form class="search-form" (submit)="submitSearch($event)">
+              <label for="place-query">{{ i18n.t('comparador.lugar') }}</label>
+              <div class="search-row">
+                <input id="place-query" #placeQuery type="search" [placeholder]="i18n.t('comparador.lugar_ejemplo')"
+                  [value]="searchQuery()" (input)="changeSearch(placeQuery.value)">
+                <button class="icon-button" type="submit" [attr.aria-label]="i18n.t('comparador.buscar_lugares')"><svg [lucideIcon]="icons.Search"></svg></button>
+              </div>
+            </form>
+            @if (searchStatus()) { <p class="panel-note" role="status">{{ searchStatus() }}</p> }
+            <div class="result-list">
+              @for (place of remotePlaces().length ? remotePlaces() : localPlaces(); track $index) {
+                <button type="button" class="result" (click)="selectPlace(place)">
+                  <svg [lucideIcon]="icons.MapPin"></svg><span><strong>{{ place.name }}</strong><small>{{ place.detail }}</small></span>
+                  <svg [lucideIcon]="icons.ChevronRight"></svg>
+                </button>
+              }
+            </div>
+          }
+          @case ('antiguos') {
+            <div class="drawer-topline" role="group" [attr.aria-label]="i18n.t('comparador.configurar')">
+              @for (entry of panes().slice(0, layout()); track $index; let index = $index) {
+                <button type="button" [attr.aria-pressed]="drawerPane() === index"
+                  (click)="drawerPane.set(index); activePane.set(index)">{{ i18n.t('comparador.mapa_n', { n: index + 1 }) }}</button>
+              }
+            </div>
+            <p class="panel-note">{{ i18n.t('comparador.antiguos_nota') }}</p>
+            @if (!superponibles()) { <p class="panel-note" role="status">{{ i18n.t('comun.cargando') }}</p> }
+            <div class="result-list">
+              @for (fila of antiguosAqui().slice(0, resultsLimit() * 4); track fila[0]) {
+                <button type="button" class="result con-anio" [class.is-selected]="panes()[drawerPane()].id === 'lam.' + fila[1] + '.' + fila[0]" (click)="superponer(fila)">
+                  <span class="anio">{{ i18n.anio(fila[3]) }}</span><span><strong>{{ fila[2] }}</strong><small>{{ i18n.lugar(fila[1]) }}</small></span>
+                </button>
+              } @empty {
+                @if (superponibles()) { <p class="panel-note">{{ i18n.t('comparador.antiguos_vacio') }}</p> }
+              }
+            </div>
+          }
+          @case ('view') {
+            <div class="action-grid">
+              <button type="button" (click)="resetCamera()"><svg [lucideIcon]="icons.LocateFixed"></svg>{{ i18n.t('comparador.vista_general') }}</button>
+              <button type="button" [attr.aria-pressed]="terrain()" (click)="toggleTerrain()"><svg [lucideIcon]="icons.Mountain"></svg>{{ i18n.t('comparador.terreno') }}</button>
+              <button type="button" (click)="openSources()"><svg [lucideIcon]="icons.Database"></svg>{{ i18n.t('comparador.fuentes') }}</button>
+              <button type="button" (click)="fullscreen()"><svg [lucideIcon]="icons.Maximize"></svg>{{ i18n.t('comparador.pantalla') }}</button>
+              </div>
+            <label class="toggle-row"><input type="checkbox" [checked]="crosshair()" (change)="crosshair.set(!crosshair())"> {{ i18n.t('comparador.centro') }}</label>
+            @if (shareUrl()) {
+              <label class="stacked">{{ i18n.t('comparador.enlace') }}<input #link type="url" readonly [value]="shareUrl()" (focus)="link.select()"></label>
+            }
+          }
+          @case ('custom') {
+            <form class="custom-form" (submit)="addCustom($event)">
+              <label class="stacked">{{ i18n.t('comparador.nombre') }}<input name="name" required maxlength="80"></label>
+              <label class="stacked">{{ i18n.t('comparador.formato') }}
+                <select #format [value]="customFormat()" (change)="customFormat.set($any(format.value))">
+                  <option value="xyz">{{ i18n.t('comparador.xyz') }}</option>
+                  <option value="tms">{{ i18n.t('comparador.tms') }}</option>
+                  <option value="wms">{{ i18n.t('comparador.wms') }}</option>
+                  <option value="style">{{ i18n.t('comparador.estilo') }}</option>
+                  <option value="geojson">GeoJSON</option>
+                </select>
+              </label>
+              <label class="stacked">URL HTTPS<input name="url" type="text" inputmode="url" required
+                [placeholder]="customFormat() === 'xyz' || customFormat() === 'tms' ? 'https://…/{z}/{x}/{y}.png' : 'https://…'"></label>
+              @if (customFormat() === 'wms') { <label class="stacked">{{ i18n.t('comparador.capa_id') }}<input name="layer" required></label> }
+              <label class="stacked">{{ i18n.t('ficha.credito') }}<input name="credit" required maxlength="140" ></label>
+              <p class="panel-note">{{ i18n.t('comparador.propio_nota') }}</p>
+              @if (customError()) { <p class="form-error" role="alert">{{ customError() }}</p> }
+              <button class="primary-button" type="submit"><svg [lucideIcon]="icons.Plus"></svg>{{ i18n.t('comparador.anadir_n', { n: drawerPane() + 1 }) }}</button>
+            </form>
+            @if (customMaps().length) {
+              <div class="result-list saved-maps">
+                @for (entry of customMaps(); track entry.id) {
+                  <div class="saved-map">
+                    <button class="result" type="button" (click)="setMap(entry); closeDrawer()"><svg [lucideIcon]="icons.Layers"></svg><span>{{ entry.name }}</span></button>
+                    <button class="icon-button" type="button" [attr.aria-label]="i18n.t('comparador.eliminar', { x: entry.name })" (click)="removeCustom(entry)"><svg [lucideIcon]="icons.X"></svg></button>
+                  </div>
+                }
+              </div>
+            }
+          }
+          @default {
+            <div class="drawer-topline" role="group" [attr.aria-label]="i18n.t('comparador.configurar')">
+              @for (entry of panes().slice(0, layout()); track $index; let index = $index) {
+                <button type="button" [attr.aria-pressed]="drawerPane() === index"
+                  (click)="drawerPane.set(index); activePane.set(index)">{{ i18n.t('comparador.mapa_n', { n: index + 1 }) }}</button>
+              }
+            </div>
+            @if (panel() === 'filters') {
+              <div class="filter-options">
+                <label class="toggle-row"><input type="checkbox" [checked]="labels()" (change)="labels.set(!labels())">{{ i18n.t('comparador.nombres') }}</label>
+                <label class="toggle-row"><input type="checkbox" [checked]="onlyHere()" (change)="onlyHere.set(!onlyHere()); resultsLimit.set(16)">{{ i18n.t('comparador.solo_aqui') }}</label>
+                <button class="text-button" type="button" (click)="labels.set(false); onlyHere.set(false); country.set(''); mapQuery.set(''); mapYear.set(''); resultsLimit.set(16)">{{ i18n.t('comun.restablecer') }}</button>
+              </div>
+            }
+            <div class="selected-map">
+              <span><small>{{ i18n.t('comparador.elegido') }}</small><strong>{{ currentMap().name }}</strong></span>
+              <button class="icon-button" type="button" [title]="i18n.t('comparador.ficha')" [attr.aria-label]="i18n.t('comparador.ficha')"
+                (click)="openSources(currentMap())"><svg [lucideIcon]="icons.Info"></svg></button>
+            </div>
+            <label class="stacked catalog-search">{{ i18n.t('comparador.buscar_mapas') }}<input #mapSearch type="search" [value]="mapQuery()"
+              [placeholder]="i18n.t('comparador.buscar_ejemplo')" (input)="mapQuery.set(mapSearch.value); resultsLimit.set(16)"></label>
+            <div class="field-grid">
+              <label class="stacked">{{ i18n.t('comun.pais') }}
+                <select #countrySelect [value]="country()" (change)="country.set(countrySelect.value); resultsLimit.set(16)">
+                  <option value="">{{ i18n.t('comun.todos') }}</option>
+                  @for (item of countries(); track item.iso) { <option [value]="item.iso">{{ item.name }}</option> }
+                </select>
+              </label>
+              <label class="stacked">{{ i18n.t('comun.anio') }}<input #year type="number" min="-1700" max="2100" [placeholder]="i18n.t('comun.cualquiera')"
+                [value]="mapYear()" (input)="mapYear.set(year.value); resultsLimit.set(16)"></label>
+            </div>
+            <div class="results-heading"><span aria-live="polite">{{ i18n.t(filteredMaps().length === 1 ? 'comun.un_mapa' : 'comun.n_mapas', { n: filteredMaps().length }) }}</span></div>
+            <div class="result-list">
+              @for (entry of filteredMaps().slice(0, resultsLimit()); track entry.id) {
+                <div class="catalog-result">
+                  <button class="result" type="button" [class.is-selected]="currentMap().id === entry.id" [attr.aria-pressed]="currentMap().id === entry.id" (click)="setMap(entry)">
+                    <svg [lucideIcon]="currentMap().id === entry.id ? icons.Check : icons.Layers"></svg>
+                    <span><strong>{{ entry.name }}</strong><small>{{ i18n.lugar(entry.iso) }}@if (period(entry)) { · {{ period(entry) }} }</small></span>
+                  </button>
+                  @if (entry.view) {
+                    <button class="icon-button" type="button" [title]="i18n.t('comparador.ir_a', { x: entry.name })"
+                      [attr.aria-label]="i18n.t('comparador.ir_a', { x: entry.name })" (click)="setMap(entry); locate(entry)">
+                      <svg [lucideIcon]="icons.MapPin"></svg>
+                    </button>
+                  }
+                </div>
+              } @empty {
+                <p class="panel-note">{{ i18n.t('comun.sin_resultados') }}</p>
+              }
+            </div>
+            @if (filteredMaps().length > resultsLimit()) {
+              <button class="wide-button" type="button" (click)="resultsLimit.set(resultsLimit() + 16)">{{ i18n.t('comun.mas') }}</button>
+            }
+            @if (currentMap().source.type === 'tiles' || currentMap().source.type === 'wms') {
+              <label class="slider-label">{{ i18n.t('comparador.opacidad', { n: drawerPane() + 1 }) }}
+                <input #opacityInput type="range" min="0.15" max="1" step="0.05" [value]="opacity()[drawerPane()]" (input)="setOpacity(opacityInput.valueAsNumber)">
+              </label>
+            }
+          }
+        }
+      </div>
+    </aside>
+  }
+
+@if (notice()) { <div class="toast" role="status">{{ notice() }}</div> }
+
+<dialog #sourceDialog class="modal" aria-labelledby="dialog-title">
+  <header class="dialog-heading">
+    <h2 id="dialog-title">{{ i18n.t('comparador.fuentes') }}</h2>
+    <button class="icon-button" type="button" [attr.aria-label]="i18n.t('comun.cerrar')" (click)="sourceDialog.close()"><svg [lucideIcon]="icons.X"></svg></button>
+  </header>
+  <div class="dialog-body">
+    @if (sourceDetails(); as entry) {
+      <button class="text-button" type="button" (click)="sourceDetails.set(null)">{{ i18n.t('comparador.todo') }}</button>
+      <article class="source-article">
+        <h3>{{ entry.name }}</h3>
+        <dl class="source-facts">
+          <div><dt>{{ i18n.t('ficha.fuente') }}</dt><dd>{{ entry.provider }}</dd></div>
+          @if (entry.coverage) { <div><dt>{{ i18n.t('ficha.cobertura') }}</dt><dd>{{ entry.coverage }}</dd></div> }
+          @if (period(entry)) { <div><dt>{{ i18n.t('ficha.fecha') }}</dt><dd>{{ period(entry) }}</dd></div> }
+          <div><dt>{{ i18n.t('ficha.credito') }}</dt><dd>{{ entry.credit }}</dd></div>
+          <div><dt>{{ i18n.t('ficha.licencia') }}</dt><dd>{{ entry.license }}</dd></div>
+        </dl>
+        @if (entry.note) { <p>{{ entry.note }}</p> }
+        <a class="source-link" [href]="entry.reference" target="_blank" rel="noopener">{{ i18n.t('ficha.original') }} <svg [lucideIcon]="icons.ArrowUpRight"></svg></a>
+      </article>
+    } @else {
+      <div class="source-filters">
+        <label class="stacked">{{ i18n.t('comparador.buscar_mapas') }}<input #sourceSearch type="search" [placeholder]="i18n.t('comparador.buscar_ejemplo')"
+          [value]="sourceQuery()" (input)="sourceQuery.set(sourceSearch.value); sourcePage.set(0)"></label>
+        <label class="stacked">{{ i18n.t('comun.pais') }}<select #sourceSelect [value]="sourceCountry()" (change)="sourceCountry.set(sourceSelect.value); sourcePage.set(0)">
+          <option value="">{{ i18n.t('comun.todos') }}</option>
+          @for (item of countries(); track item.iso) { <option [value]="item.iso">{{ item.name }}</option> }
+        </select></label>
+      </div>
+      <div class="result-list source-list">
+        @for (entry of sourceResults().slice(sourcePage() * perPage, (sourcePage() + 1) * perPage); track entry.id) {
+          <button class="result" type="button" (click)="sourceDetails.set(entry)">
+            <svg [lucideIcon]="icons.Database"></svg><span><strong>{{ entry.name }}</strong><small>{{ entry.provider }} · {{ i18n.lugar(entry.iso) }}@if (period(entry)) { · {{ period(entry) }} }</small></span>
+            <svg [lucideIcon]="icons.ChevronRight"></svg>
+          </button>
+        } @empty {
+          <p class="panel-note">{{ i18n.t('comun.sin_resultados') }}</p>
+        }
+      </div>
+      <div class="pagination">
+        <button type="button" [disabled]="!sourcePage()" (click)="sourcePage.set(sourcePage() - 1)">{{ i18n.t('comun.anterior') }}</button>
+        <span>{{ i18n.t('comun.n_mapas', { n: sourceResults().length }) }}</span>
+        <button type="button" [disabled]="(sourcePage() + 1) * perPage >= sourceResults().length" (click)="sourcePage.set(sourcePage() + 1)">{{ i18n.t('comun.siguiente') }}</button>
+      </div>
+    }
+  </div>
+</dialog>

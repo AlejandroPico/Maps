@@ -1,0 +1,630 @@
+{
+ "tipos": {
+  "general": "Muestran un territorio completo con sus fronteras, provincias, ciudades y ríos. Son los mapas de los atlas y de las paredes de las escuelas.\nConviene mirarlos con ojo crítico: una frontera dibujada con trazo firme podía ser una reclamación, un deseo o un error copiado durante décadas. Los colores a mano, que servían para distinguir provincias, a menudo los añadía el vendedor y varían entre dos ejemplares de la misma plancha.",
+  "mapamundi": "Representan toda la Tierra conocida. Los medievales ordenaban el mundo según la fe y la historia, con Jerusalén en el centro o el este arriba. Los del Renacimiento intentaron medirlo.\nTodos afrontan el mismo problema: una esfera no puede extenderse sobre un papel sin deformarse. Cada proyección decide qué conserva (los ángulos, las superficies o las distancias) y qué sacrifica. Por eso Groenlandia parece tan grande como África en un Mercator, aunque es unas catorce veces menor.",
+  "topografico": "Describen la forma del terreno: montañas, ríos, caminos, bosques y pueblos, a una escala precisa. Las curvas de nivel unen puntos de igual altitud; cuanto más juntas están, más empinada es la ladera.\nAntes de las curvas, el relieve se dibujaba con perfiles de montañas o con pequeños trazos llamados normales. Las grandes series nacionales empezaron en el siglo XVIII con el mapa de Cassini en Francia y exigieron décadas de mediciones por triangulación.",
+  "ciudad": "Planos de calles, murallas, manzanas y edificios. Los del siglo XVI solían ser vistas a vuelo de pájaro, dibujadas como si el autor flotara sobre los tejados. Desde el siglo XVII se impuso la planta medida en vertical.\nSon una fuente excelente para seguir el crecimiento de una ciudad: aparecen puertas y conventos desaparecidos, ríos hoy cubiertos y ensanches que en algún caso se quedaron en el papel.",
+  "nautico": "Hechos para navegar. Los portulanos medievales detallan la costa con los nombres de los puertos escritos hacia tierra y una red de líneas de rumbo que parten de rosas de los vientos.\nLas cartas posteriores añaden sondas (los números en el mar, que indican la profundidad), bajos, faros y fondeaderos. El interior queda casi vacío: para un piloto no importaba. Muchas se consideraban secreto de Estado.",
+  "militar": "Sitios, batallas, fortalezas y mapas de campaña. Unos se trazaban para preparar la operación y otros se imprimían después para celebrarla o venderla como noticia.\nEn los planos de asedio se distinguen los baluartes en punta, las trincheras en zigzag que avanzaban hacia la muralla y las líneas de tiro. En el siglo XX, los servicios cartográficos de los ejércitos llegaron a cubrir continentes enteros.",
+  "transporte": "Caminos, postas, ferrocarriles, canales, líneas aéreas y metros. Su objetivo es que alguien llegue, así que muchos renuncian a la exactitud geográfica y resaltan las conexiones.\nEl ejemplo extremo es el esquema de metro: distancias regulares y ángulos fijos. La idea es antigua, porque la Tabula Peutingeriana ya comprimía el Imperio romano en una tira para mostrar etapas y distancias.",
+  "catastral": "Registran a quién pertenece cada parcela y qué superficie tiene, casi siempre para cobrar impuestos. Trabajan a escalas muy grandes, en las que se ve cada campo y cada casa.\nHoy sirven para reconstruir el paisaje agrario, la toponimia menor y la historia de las familias. Los mapas de seguros contra incendios, primos suyos, llegaban a indicar de qué material era cada edificio.",
+  "sociedad": "Mapas de la gente: cuántos viven en cada sitio, qué lengua hablan, qué religión practican, cómo votan o de qué enferman. Nacieron en el siglo XIX, con los censos modernos.\nSon poderosos y delicados. Al colorear una región de un solo tono borran a las minorías, y algunos mapas étnicos se usaron para justificar fronteras. Fíjate siempre en quién contó y con qué categorías.",
+  "economia": "Cultivos, bosques, pesca, comercio, industria y espacios naturales. Muchos usan símbolos proporcionales: círculos o franjas cuyo tamaño equivale a una cantidad.\nLos mapas coloniales de recursos dicen tanto de lo que había como de lo que alguien quería llevarse. Los de vegetación y fauna permiten comparar el paisaje de hace un siglo con el actual.",
+  "geologico": "Muestran las rocas que hay bajo el suelo, con un color para cada edad. La convención es internacional, de modo que un geólogo reconoce el Jurásico o el Cretácico por el tono.\nWilliam Smith publicó en 1815 el primer mapa geológico detallado de un país entero. Se usan para buscar agua y minerales, trazar túneles y conocer el riesgo de terremotos y volcanes.",
+  "clima": "Temperaturas, lluvias, vientos y horas de sol. Humboldt popularizó en 1817 las isotermas, líneas que unen lugares con la misma temperatura media.\nLa clasificación de Köppen, con sus códigos de letras, resume temperatura y lluvia y sigue en uso. Compara dos mapas climáticos separados por un siglo y verás cómo se desplazan las zonas.",
+  "celeste": "Mapas del cielo, de la Luna y de otros mundos. Las cartas estelares antiguas podían dibujar las constelaciones del revés, como si se mirase la bóveda celeste desde fuera.\nLa Luna se cartografió en detalle desde 1645 y muchos de sus nombres proceden del mapa de Riccioli de 1651. Los canales de Marte recuerdan que también se puede cartografiar lo que no existe.",
+  "pictorico": "Mapas que cuentan una historia con dibujos: monumentos, animales, personajes, sátira política o publicidad turística. La exactitud es secundaria.\nEn el siglo XIX, Europa se dibujó muchas veces como un reparto de personajes peleados, con cada país convertido en caricatura. Son mapas para persuadir o divertir, y retratan muy bien la mentalidad de su época.",
+  "aereo": "Fotografías tomadas desde aviones y corregidas para que se puedan medir como un mapa: entonces se llaman ortofotos. Las primeras grandes coberturas son de los años veinte.\nEn España, los vuelos americanos de 1945-1946 y 1956-1957 son un retrato único del país antes de la gran urbanización. En el comparador puedes ponerlos al lado de la imagen actual del mismo lugar.",
+  "satelite": "La Tierra vista desde el espacio. Los satélites espía Corona, de los años sesenta, dejaban caer la película en una cápsula con paracaídas; sus fotos se desclasificaron en 1995.\nHoy la misión europea Sentinel-2 fotografía cada lugar cada pocos días con un detalle de diez metros. Los mosaicos sin nubes combinan miles de esas pasadas.",
+  "relieve": "La forma del terreno sin nada encima. El sombreado imita una luz que llega desde el noroeste, una dirección imposible en gran parte del hemisferio norte, porque con otra iluminación el ojo confunde valles y montañas.\nLos modelos más finos se miden con láser desde un avión (lidar) y atraviesan la vegetación: así han aparecido caminos, muros y yacimientos ocultos bajo el bosque.",
+  "callejero": "Los mapas de uso diario: calles, nombres, comercios y transporte de hoy. En el comparador sirven de referencia para orientarse sobre un mapa antiguo.\nOpenStreetMap, el más abierto, lo mantienen voluntarios de todo el mundo desde 2004."
+ },
+ "epocas": {
+  "1": "Roma administra el Mediterráneo con itinerarios, catastros y listas de distancias. Casi ningún mapa de entonces ha sobrevivido: lo que se ve aquí son copias medievales y reconstrucciones modernas.",
+  "2": "En Alejandría, Claudio Ptolomeo reúne las coordenadas de unos ocho mil lugares y explica cómo proyectar la esfera sobre un plano. Su Geografía tardará más de mil años en transformar la cartografía europea.",
+  "6": "El mundo antiguo se transmite en copias. En Madaba, en la actual Jordania, un mosaico de iglesia retrata Tierra Santa con Jerusalén en detalle: es el mapa conservado más antiguo de la región.",
+  "9": "En Bagdad se traducen y corrigen los textos griegos por encargo del califa al-Mamún. En Europa, los monasterios copian esquemas sencillos del mundo.",
+  "10": "La escuela de al-Balkhi dibuja las provincias del islam con líneas rectas y arcos, pensadas para memorizarlas. En la península ibérica, los Beatos incluyen mapamundis con los apóstoles repartidos por la Tierra.",
+  "11": "Se copian mapamundis para ilustrar comentarios bíblicos y enciclopedias. En El Cairo, el Libro de las curiosidades reúne mapas de islas, puertos y ríos.",
+  "12": "Al-Idrisi termina en 1154, en la corte normanda de Palermo, el mapa más completo de su tiempo. En China se graba en piedra el Yu Ji Tu, con una cuadrícula de escala constante.",
+  "13": "Aparecen los portulanos: de pronto, el Mediterráneo tiene su forma real. A la vez se pintan los grandes mapamundis de iglesia, como los de Ebstorf y Hereford, que son enciclopedias ilustradas.",
+  "14": "Mallorca se convierte en un centro de la cartografía náutica. El Atlas catalán de 1375 une la precisión de los portulanos con noticias de los viajeros que habían llegado a China.",
+  "15": "La Geografía de Ptolomeo se traduce al latín y la imprenta la multiplica. Los navegantes portugueses bordean África. En 1492, justo antes del regreso de Colón, Martin Behaim construye el globo terráqueo más antiguo que se conserva: sin América.\nEs el siglo en que el mapa deja de ser una pieza única para convertirse en un objeto que se imprime, se vende y se corrige.",
+  "16": "El mundo crece más rápido que el papel. Juan de la Cosa dibuja América en 1500, Waldseemüller le pone nombre en 1507 y Mercator resuelve en 1569 cómo navegar con una línea recta. Ortelius publica en 1570 el primer atlas moderno.\nSevilla y Lisboa guardan sus padrones como secretos de Estado, y Amberes se convierte en la capital del grabado.",
+  "17": "Ámsterdam domina el negocio. Los Blaeu y los Hondius imprimen atlas de lujo en los que la decoración compite con la geografía. California aparece como una isla en muchos mapas.\nMientras tanto, la triangulación y el telescopio preparan una cartografía basada en medidas. Los jesuitas llevan los métodos europeos a China y traen a Europa los conocimientos chinos.",
+  "18": "El siglo de la medida. Francia se triangula entera bajo la dirección de los Cassini, el cronómetro permite calcular la longitud en el mar y Cook cartografía el Pacífico con una exactitud asombrosa.\nLos cartógrafos empiezan a dejar en blanco lo que no saben, en lugar de rellenarlo con monstruos o montañas supuestas.",
+  "19": "Los Estados miden cada palmo de su territorio y la litografía abarata los mapas. Nacen los temáticos: geología, clima, población, epidemias. El mapa del cólera de John Snow, de 1854, ayuda a entender cómo se transmite la enfermedad.\nEs también el siglo del reparto colonial, con fronteras trazadas a regla sobre territorios que los negociadores no habían pisado.",
+  "20": "El avión y después el satélite cambian el punto de vista. Las dos guerras mundiales producen millones de hojas. Marie Tharp revela el fondo de los océanos y su dorsal, una prueba decisiva para la tectónica de placas.\nDesde los años sesenta, los sistemas de información geográfica convierten el mapa en una base de datos.",
+  "21": "El mapa va en el bolsillo y nos coloca en el centro. Millones de voluntarios dibujan OpenStreetMap y los satélites públicos fotografían el planeta cada pocos días.\nAl mismo tiempo, archivos y bibliotecas digitalizan sus fondos: por eso puedes ver aquí mapas que antes exigían un viaje y un permiso."
+ },
+ "celebres": {
+  "turin": {
+   "titulo": "Papiro de las minas de Turín",
+   "autor": "Amennakht",
+   "fecha": "h. 1150 a. C.",
+   "lugar": "Uadi Hammamat, Egipto",
+   "texto": "Se considera el mapa topográfico más antiguo que se conserva. Muestra unos quince kilómetros del Uadi Hammamat, en el desierto oriental de Egipto, con el camino, las canteras, las minas de oro y un poblado.\nLas montañas están coloreadas según el tipo de roca, lo que lo convierte también en el primer mapa geológico conocido. Se preparó para una expedición de Ramsés IV en busca de piedra."
+  },
+  "babilonia": {
+   "titulo": "Mapa babilónico del mundo",
+   "autor": "Anónimo",
+   "fecha": "h. siglo VI a. C.",
+   "lugar": "Sippar, Irak",
+   "texto": "Una tablilla de arcilla de unos doce centímetros. Babilonia es el rectángulo del centro, atravesado por el Éufrates, y un anillo de agua salada, el «río Amargo», rodea la tierra. Fuera quedan regiones remotas dibujadas como triángulos.\nEl texto cuneiforme describe los animales y héroes de esas tierras lejanas. No pretendía guiar a nadie: explicaba el orden del mundo."
+  },
+  "eratostenes": {
+   "titulo": "El mundo según Eratóstenes",
+   "autor": "Reconstrucción de E. H. Bunbury",
+   "fecha": "h. 220 a. C. (reconstrucción de 1879)",
+   "lugar": "Alejandría",
+   "texto": "Eratóstenes, director de la Biblioteca de Alejandría, calculó el perímetro de la Tierra comparando las sombras de dos ciudades y dibujó el mundo sobre una red de paralelos y meridianos.\nEl original se perdió. Esta es una reconstrucción del siglo XIX a partir de las citas de Estrabón y otros autores."
+  },
+  "peutinger": {
+   "titulo": "Tabula Peutingeriana",
+   "autor": "Copia medieval de un original romano",
+   "fecha": "Siglos IV-XIII",
+   "lugar": "Imperio romano",
+   "texto": "Un mapa de carreteras del Imperio romano comprimido en una tira de casi siete metros de largo y poco más de treinta centímetros de alto. Las formas se aplastan, pero las rutas y las distancias entre paradas son lo que importa.\nLo que se conserva es una copia hecha hacia 1200 de un original de la Antigüedad tardía. Falta el extremo occidental, con casi toda Hispania."
+  },
+  "madaba": {
+   "titulo": "Mosaico de Madaba",
+   "autor": "Anónimo bizantino",
+   "fecha": "h. 560",
+   "lugar": "Madaba, Jordania",
+   "texto": "El suelo de una iglesia bizantina con el mapa más antiguo conservado de Tierra Santa. En su origen tenía unos dos millones de teselas y llegaba del Líbano al delta del Nilo.\nJerusalén aparece con sus murallas, sus puertas y la gran calle con columnas. Los arqueólogos la han usado como guía para excavar."
+  },
+  "ptolomeo": {
+   "titulo": "El mundo de Ptolomeo",
+   "autor": "Según Claudio Ptolomeo",
+   "fecha": "Siglo II, edición de 1482",
+   "lugar": "Alejandría y Ulm",
+   "texto": "Hacia el año 150, Ptolomeo reunió las coordenadas de miles de lugares y explicó cómo dibujar una esfera en un plano. Olvidada durante siglos en Occidente, su Geografía volvió al latín hacia 1406.\nLa edición impresa de Ulm la difundió por toda Europa. El océano Índico aparece cerrado, como un gran lago, y Asia es demasiado ancha: ese error animó a Colón a buscarla por el oeste."
+  },
+  "dunhuang": {
+   "titulo": "Atlas celeste de Dunhuang",
+   "autor": "Anónimo",
+   "fecha": "h. 700",
+   "lugar": "Dunhuang, China",
+   "texto": "El atlas estelar completo más antiguo que se conserva. Este rollo de papel, hallado en una cueva sellada de la Ruta de la Seda, sitúa más de mil trescientas estrellas.\nLa región del polo se dibuja en círculo y el resto en franjas rectangulares, un recurso parecido al de las proyecciones cilíndricas europeas, que llegaron muchos siglos después."
+  },
+  "beato": {
+   "titulo": "Mapamundi del Beato de Burgo de Osma",
+   "autor": "Martino y Petrus",
+   "fecha": "1086",
+   "lugar": "El Burgo de Osma, España",
+   "texto": "Ilustra el comentario al Apocalipsis que Beato de Liébana escribió en el siglo VIII. El este está arriba, con el Paraíso, y las cabezas de los apóstoles señalan dónde predicó cada uno.\nAl sur aparece una cuarta parte del mundo, abrasada por el sol, donde vive un ser que se da sombra con su único pie."
+  },
+  "kashgari": {
+   "titulo": "Mapa de Mahmud al-Kashgari",
+   "autor": "Mahmud al-Kashgari",
+   "fecha": "h. 1074",
+   "lugar": "Bagdad",
+   "texto": "Acompaña al primer diccionario de las lenguas túrquicas. El centro del mundo no es Jerusalén ni La Meca, sino Balasagun, una ciudad de Asia Central.\nRecoge pueblos, ríos y desiertos desde el Volga hasta Japón, que aparece en el extremo oriental: es una de las representaciones más antiguas del archipiélago."
+  },
+  "yujitu": {
+   "titulo": "Yu Ji Tu, el mapa de las huellas de Yu",
+   "autor": "Anónimo",
+   "fecha": "1136",
+   "lugar": "Xi’an, China",
+   "texto": "Grabado en piedra para sacar copias por frotación. La cuadrícula equivale a cien li por lado, unos cincuenta kilómetros, y mantiene la escala en todo el mapa.\nLa costa y los grandes ríos tienen una exactitud que Europa no igualó hasta varios siglos después."
+  },
+  "idrisi": {
+   "titulo": "Tabula Rogeriana",
+   "autor": "Muhammad al-Idrisi",
+   "fecha": "1154",
+   "lugar": "Palermo, Sicilia",
+   "texto": "Al-Idrisi, nacido en Ceuta, trabajó unos quince años en la corte de Roger II de Sicilia interrogando a viajeros. El resultado describe el mundo desde las islas del Atlántico hasta China.\nEl sur está arriba, como era habitual en la cartografía islámica. Esta reproducción une las setenta hojas del manuscrito y fue preparada por Konrad Miller en el siglo XX."
+  },
+  "isidoro": {
+   "titulo": "Mapa de T en O",
+   "autor": "Según Isidoro de Sevilla",
+   "fecha": "Siglo VII, copia del XIII",
+   "lugar": "Sevilla",
+   "texto": "El esquema más repetido de la Edad Media: un círculo, la O, dividido por una T de agua. Asia ocupa la mitad superior; Europa y África, los cuartos de abajo.\nLa T la forman el Mediterráneo, el Nilo y el Don. Es un diagrama para recordar cómo se reparte el mundo, y desmiente que entonces se creyera que la Tierra era plana: la O representa la parte habitada de una esfera."
+  },
+  "psalterio": {
+   "titulo": "Mapamundi del Salterio",
+   "autor": "Anónimo",
+   "fecha": "h. 1265",
+   "lugar": "Londres",
+   "texto": "Cabe en la palma de la mano: mide menos de diez centímetros de diámetro. Iluminado para un libro de salmos, coloca Jerusalén justo en el centro y a Cristo por encima del mundo.\nEn el borde de África se alinean las razas monstruosas de la tradición antigua, y una muralla encierra a Gog y Magog."
+  },
+  "pisana": {
+   "titulo": "Carta Pisana",
+   "autor": "Anónimo",
+   "fecha": "Finales del siglo XIII",
+   "lugar": "Mediterráneo",
+   "texto": "Una de las cartas náuticas más antiguas que se conservan. Sobre una piel de animal, el Mediterráneo aparece de repente con una forma muy cercana a la real.\nNadie sabe con certeza cómo se logró ese salto. La brújula y la experiencia acumulada de los pilotos explican buena parte. Los nombres de los puertos se escriben hacia tierra para dejar limpia la costa."
+  },
+  "ebstorf": {
+   "titulo": "Mapamundi de Ebstorf",
+   "autor": "Atribuido a Gervasio de Tilbury",
+   "fecha": "h. 1300",
+   "lugar": "Ebstorf, Alemania",
+   "texto": "Era el mayor mapamundi medieval conocido: unos tres metros y medio de lado, pintado sobre treinta pieles de cabra. La Tierra es el cuerpo de Cristo, con la cabeza al este y los pies al oeste.\nEl original ardió en el bombardeo de Hannover de 1943. Lo que vemos procede de fotografías y copias anteriores."
+  },
+  "hereford": {
+   "titulo": "Mapamundi de Hereford",
+   "autor": "Ricardo de Haldingham",
+   "fecha": "h. 1300",
+   "lugar": "Hereford, Inglaterra",
+   "texto": "El mayor mapamundi medieval que sigue existiendo, sobre una sola piel de ternera de más de metro y medio. Reúne unas quinientas ilustraciones: ciudades, episodios bíblicos, plantas, animales y pueblos fantásticos.\nEra una enciclopedia visual. Los rótulos de Europa y África están intercambiados, un despiste que lleva siete siglos a la vista de todos."
+  },
+  "opicinus": {
+   "titulo": "El mundo de Opicinus de Canistris",
+   "autor": "Opicinus de Canistris",
+   "fecha": "h. 1335-1350",
+   "lugar": "Aviñón",
+   "texto": "Opicinus trabajaba en la corte papal de Aviñón. Tras una enfermedad empezó a dibujar mapas en los que las costas del Mediterráneo se convierten en personas que conversan.\nEuropa y África son dos figuras enfrentadas. Lo sorprendente es que, bajo la alegoría, las costas son las de los mejores portulanos de su tiempo."
+  },
+  "gough": {
+   "titulo": "Mapa de Gough",
+   "autor": "Anónimo",
+   "fecha": "Siglos XIV-XV",
+   "lugar": "Gran Bretaña",
+   "texto": "El mapa de carreteras más antiguo que se conserva de Gran Bretaña y el primero que le da una forma reconocible. El este está arriba.\nIncluye cientos de poblaciones, y las líneas rojas anotan distancias entre algunas de ellas. Debe su nombre a Richard Gough, que lo compró en 1774 por media corona."
+  },
+  "cresques": {
+   "titulo": "Atlas catalán",
+   "autor": "Atribuido a Cresques Abraham",
+   "fecha": "1375",
+   "lugar": "Mallorca",
+   "texto": "Obra maestra de la escuela mallorquina, atribuida al cartógrafo judío Cresques Abraham. Seis tablas de pergamino unen un portulano muy preciso con noticias de Asia tomadas de Marco Polo.\nEn África, el rey Mansa Musa de Malí sostiene una pepita de oro. En Asia avanza una caravana de camellos. Perteneció pronto al rey de Francia y hoy está en París."
+  },
+  "kangnido": {
+   "titulo": "Kangnido",
+   "autor": "Yi Hoe y Kwon Kun",
+   "fecha": "1402 (copia posterior)",
+   "lugar": "Corea",
+   "texto": "Mapa coreano del mundo que combina fuentes chinas e islámicas. China ocupa el centro y Corea aparece enorme, casi tan grande como África.\nLo notable es que África tiene un extremo sur rodeado de mar, dibujado décadas antes de que los portugueses doblaran el cabo de Buena Esperanza. El original se perdió: quedan copias en Japón."
+  },
+  "vinland": {
+   "titulo": "El mapa de Vinlandia",
+   "autor": "Falsificador desconocido",
+   "fecha": "Siglo XX, sobre pergamino del XV",
+   "lugar": "Yale",
+   "texto": "Se presentó en 1965 como la prueba de que los vikingos habían cartografiado América antes que Colón. El pergamino es del siglo XV, pero la tinta contiene un pigmento de titanio que se empezó a fabricar en los años veinte.\nYale confirmó en 2021 que es falso. Los vikingos sí llegaron a América, pero este mapa no lo demuestra."
+  },
+  "framauro": {
+   "titulo": "Mapamundi de Fra Mauro",
+   "autor": "Fra Mauro",
+   "fecha": "h. 1450",
+   "lugar": "Murano, Venecia",
+   "texto": "Un monje que apenas salía de su monasterio reunió relatos de viajeros, navegantes y Marco Polo en un disco de casi dos metros. El sur está arriba.\nFra Mauro duda, compara fuentes y corrige a Ptolomeo por escrito sobre el propio mapa. Afirma que se puede rodear África, y desplaza Jerusalén del centro con una explicación razonada."
+  },
+  "martellus": {
+   "titulo": "Mapa de Martellus",
+   "autor": "Henricus Martellus",
+   "fecha": "h. 1490",
+   "lugar": "Florencia",
+   "texto": "El mundo que conocía Europa justo antes del primer viaje de Colón. Incorpora el paso de Bartolomeu Dias por el sur de África en 1488, de modo que el Índico ya no está cerrado.\nEurasia es demasiado ancha, lo que hacía parecer corta la travesía hacia Asia por el Atlántico. Es posible que Colón consultara un mapa muy parecido."
+  },
+  "behaim": {
+   "titulo": "Erdapfel, el globo de Behaim",
+   "autor": "Martin Behaim",
+   "fecha": "1492",
+   "lugar": "Núremberg",
+   "texto": "El globo terráqueo más antiguo que se conserva. Se terminó mientras Colón cruzaba el Atlántico, así que entre Europa y Asia solo hay océano e islas legendarias.\nSu nombre significa «manzana de la tierra». Lleva más de cien ilustraciones y muchos textos con noticias comerciales."
+  },
+  "cosa": {
+   "titulo": "Mapamundi de Juan de la Cosa",
+   "autor": "Juan de la Cosa",
+   "fecha": "1500",
+   "lugar": "El Puerto de Santa María, España",
+   "texto": "El primer mapa conservado que muestra América. Juan de la Cosa, propietario de la nao Santa María, viajó con Colón y dibujó lo que había visto.\nCuba ya es una isla, aunque Colón insistía en que era tierra firme. El Nuevo Mundo va en verde intenso. Lo encontró un coleccionista en París en 1832 y hoy está en el Museo Naval de Madrid."
+  },
+  "cantino": {
+   "titulo": "Planisferio de Cantino",
+   "autor": "Anónimo portugués",
+   "fecha": "1502",
+   "lugar": "Lisboa",
+   "texto": "Un mapa robado. Alberto Cantino, agente del duque de Ferrara, pagó doce ducados a alguien de Lisboa para sacar de contrabando una copia de los descubrimientos portugueses.\nMuestra la costa de Brasil, África con un perfil excelente y la línea del Tratado de Tordesillas que repartía el mundo entre Castilla y Portugal."
+  },
+  "imola": {
+   "titulo": "Plano de Imola",
+   "autor": "Leonardo da Vinci",
+   "fecha": "1502",
+   "lugar": "Imola, Italia",
+   "texto": "Leonardo trabajaba como ingeniero para César Borgia cuando dibujó esta ciudad vista desde la vertical, sin perspectiva. Calles, solares y patios guardan sus proporciones.\nEs uno de los primeros planos modernos de una ciudad, trazado cuando lo normal era pintarlas de perfil."
+  },
+  "waldseemuller": {
+   "titulo": "Universalis Cosmographia",
+   "autor": "Martin Waldseemüller",
+   "fecha": "1507",
+   "lugar": "Saint-Dié, Francia",
+   "texto": "El primer mapa que usa la palabra «América», escrita sobre el actual Brasil en honor de Américo Vespucio. Muestra el Nuevo Mundo separado de Asia, con un océano al otro lado, años antes de que un europeo viera el Pacífico desde América.\nDe unos mil ejemplares solo se conoce uno, hallado en un castillo alemán en 1901. La Biblioteca del Congreso pagó por él diez millones de dólares."
+  },
+  "piri": {
+   "titulo": "Mapa de Piri Reis",
+   "autor": "Piri Reis",
+   "fecha": "1513",
+   "lugar": "Galípoli, Imperio otomano",
+   "texto": "El almirante otomano Piri Reis explicó en el propio mapa que había reunido una veintena de fuentes, entre ellas una carta de Colón. Se conserva solo la parte occidental, con España, África y América.\nLa costa del sur no es la Antártida sin hielo, como afirma una leyenda moderna, sino Sudamérica doblada para que cupiera en el pergamino."
+  },
+  "durero": {
+   "titulo": "Hemisferio celeste norte",
+   "autor": "Alberto Durero",
+   "fecha": "1515",
+   "lugar": "Núremberg",
+   "texto": "El primer mapa estelar impreso en Europa. Durero grabó las constelaciones, Johannes Stabius hizo los cálculos y Conrad Heinfogel situó las estrellas.\nEn las esquinas aparecen cuatro astrónomos, entre ellos Ptolomeo y el persa al-Sufi. Las figuras se ven del revés, como si se mirase la esfera celeste desde fuera."
+  },
+  "utopia": {
+   "titulo": "La isla de Utopía",
+   "autor": "Ambrosius Holbein",
+   "fecha": "1518",
+   "lugar": "Ningún lugar",
+   "texto": "Un mapa de un sitio inventado, grabado para la edición de Basilea del libro de Tomás Moro. La isla tiene forma de media luna y el navegante del primer plano la señala a su acompañante.\nEntorna los ojos: el barco parece la dentadura de una calavera. Algunos estudiosos creen que Holbein escondió ahí un juego con el apellido Morus y el memento mori."
+  },
+  "miller": {
+   "titulo": "Atlas Miller: Tierra del Brasil",
+   "autor": "Lopo Homem, Pedro y Jorge Reinel",
+   "fecha": "1519",
+   "lugar": "Lisboa",
+   "texto": "Una lámina de lujo del atlas encargado por la corona portuguesa. El interior de Brasil se llena de guacamayos, monos y personas que cortan palo brasil, la madera que daría nombre al país.\nLa costa es la de las cartas náuticas; lo demás es una mezcla de noticia y fantasía para impresionar en la corte."
+  },
+  "tenochtitlan": {
+   "titulo": "Plano de Tenochtitlan",
+   "autor": "Anónimo",
+   "fecha": "1524",
+   "lugar": "Núremberg",
+   "texto": "La primera imagen impresa de la capital mexica, publicada con las cartas de Hernán Cortés, cuando la ciudad ya había sido destruida. Se ven las calzadas sobre el lago, el recinto sagrado y los barrios con canales.\nEl grabador europeo le dio aire de ciudad alemana, pero la estructura podría proceder de un modelo indígena."
+  },
+  "ribero": {
+   "titulo": "Mapa de Diego Ribero",
+   "autor": "Diego Ribero",
+   "fecha": "1529",
+   "lugar": "Sevilla",
+   "texto": "Copia del Padrón Real, el mapa maestro y secreto que la Casa de la Contratación de Sevilla actualizaba con lo que traía cada piloto. Ya incorpora la vuelta al mundo de Elcano.\nEl Pacífico aparece por fin con su inmensa anchura. En el extremo, las Molucas quedan en el lado español, justo lo que Castilla quería demostrar."
+  },
+  "cartamarina": {
+   "titulo": "Carta Marina",
+   "autor": "Olaus Magnus",
+   "fecha": "1539",
+   "lugar": "Venecia y Roma",
+   "texto": "El primer mapa detallado de los países nórdicos, obra de un clérigo sueco exiliado que tardó doce años. En tierra hay trineos, osos y batallas sobre el hielo.\nEl mar está lleno de monstruos que copiaron generaciones de cartógrafos. Hay estudios que relacionan los remolinos dibujados junto a Islandia con un frente oceánico real."
+  },
+  "uppsala": {
+   "titulo": "Mapa de Uppsala",
+   "autor": "Anónimo, atribuido a tlacuilos de Tlatelolco",
+   "fecha": "h. 1550",
+   "lugar": "Ciudad de México",
+   "texto": "La Ciudad de México y su lago pocos años después de la conquista, pintados sobre piel por artistas indígenas del entorno del Colegio de Tlatelolco.\nMás de un centenar de personas pescan, cazan patos, cortan leña y cargan mercancías. Los lugares llevan glifos nahuas. Se conserva en la Universidad de Uppsala, en Suecia."
+  },
+  "escorial": {
+   "titulo": "Mapa de España del Atlas de El Escorial",
+   "autor": "Atribuido a Alonso de Santa Cruz",
+   "fecha": "h. 1538-1554",
+   "lugar": "España",
+   "texto": "Mapa general del primer gran proyecto para levantar un atlas detallado de la península, muy adelantado a su época. Las hojas del atlas reúnen miles de poblaciones con una densidad que no se superó en más de un siglo.\nQuedó manuscrito y casi olvidado en la biblioteca de El Escorial. Los historiadores discuten todavía el papel de Alonso de Santa Cruz y de Pedro de Esquivel."
+  },
+  "mercator": {
+   "titulo": "Proyección de Mercator",
+   "autor": "Gerardus Mercator",
+   "fecha": "1569",
+   "lugar": "Duisburgo",
+   "texto": "Mercator separó los paralelos a medida que se acercan a los polos para que un rumbo constante de brújula fuera una línea recta. Los marinos tardaron en entenderlo, pero acabó siendo la base de todas las cartas náuticas.\nEl precio es agrandar las tierras lejanas al ecuador. Una variante de esta misma proyección es la que usan los mapas de tu teléfono."
+  },
+  "ortelius": {
+   "titulo": "Typus Orbis Terrarum",
+   "autor": "Abraham Ortelius",
+   "fecha": "1570",
+   "lugar": "Amberes",
+   "texto": "El mapamundi que abre el Theatrum Orbis Terrarum, considerado el primer atlas moderno: mapas de tamaño uniforme, con texto y con la lista de sus fuentes.\nUn enorme continente austral imaginario ocupa el sur. Años después, Ortelius observó que las costas de América y África parecían encajar, una intuición de la deriva continental."
+  },
+  "europaregina": {
+   "titulo": "Europa Regina",
+   "autor": "Sebastian Münster",
+   "fecha": "1588",
+   "lugar": "Basilea",
+   "texto": "Europa convertida en reina. Hispania es la cabeza coronada, Francia y Alemania forman el busto, Italia es el brazo derecho y Bohemia, un medallón sobre el pecho.\nLa idea la dibujó Johannes Putsch en 1537 en honor de los Habsburgo. Colocar España en la corona no era casualidad."
+  },
+  "trebol": {
+   "titulo": "El mundo como un trébol",
+   "autor": "Heinrich Bünting",
+   "fecha": "1581",
+   "lugar": "Magdeburgo",
+   "texto": "Europa, Asia y África son tres hojas que nacen de Jerusalén. Bünting, un pastor protestante, sabía perfectamente que el mundo no era así: dibujó el emblema de Hannover, su ciudad natal.\nAmérica se asoma en una esquina e Inglaterra y Escandinavia flotan arriba."
+  },
+  "bufon": {
+   "titulo": "El mundo con gorro de bufón",
+   "autor": "Anónimo",
+   "fecha": "h. 1580-1590",
+   "lugar": "Posiblemente Amberes",
+   "texto": "Un mapamundi muy correcto para su tiempo ocupa el lugar de la cara de un bufón. Las frases que lo rodean hablan de la vanidad: «el número de los necios es infinito», dice una de ellas.\nNadie sabe quién lo hizo ni por qué. Sigue siendo uno de los mapas más enigmáticos que existen."
+  },
+  "hispaniae": {
+   "titulo": "Regni Hispaniae",
+   "autor": "Abraham Ortelius",
+   "fecha": "1570 y ediciones posteriores",
+   "lugar": "Amberes",
+   "texto": "España y Portugal en el atlas de Ortelius, la imagen de la península que circuló por toda Europa durante décadas.\nMira la forma de la costa, los reinos y la cantidad de pueblos del interior; después compárala con el mapa de Tomás López de 1770."
+  },
+  "ricci": {
+   "titulo": "Kunyu Wanguo Quantu",
+   "autor": "Matteo Ricci, Li Zhizao y Zhong Wentao",
+   "fecha": "1602",
+   "lugar": "Pekín",
+   "texto": "El jesuita Matteo Ricci y sus colaboradores chinos imprimieron este mapa de los diez mil países en seis paneles de casi dos metros de alto. Es el primero en chino que muestra América.\nEl Pacífico va en el centro, de modo que China no queda en una esquina. Muchos nombres geográficos que se crearon aquí se siguen usando en chino."
+  },
+  "leo": {
+   "titulo": "Leo Belgicus",
+   "autor": "Varios autores",
+   "fecha": "Desde 1583",
+   "lugar": "Países Bajos",
+   "texto": "Los Países Bajos dibujados como un león, emblema de casi todas sus provincias. La idea fue de Michael von Aitzing, en plena guerra contra la monarquía hispánica.\nSe reeditó durante más de un siglo. En algunas versiones el león ruge con la espada en alto; en las de los años de tregua, descansa."
+  },
+  "champlain": {
+   "titulo": "La Nueva Francia de Champlain",
+   "autor": "Samuel de Champlain",
+   "fecha": "1612",
+   "lugar": "Canadá",
+   "texto": "Samuel de Champlain, fundador de Quebec, levantó él mismo buena parte de estas costas. Para el interior se apoyó en lo que le contaron los pueblos indígenas, y así anotó lagos que no había visto.\nEn los márgenes dibujó plantas y animales con tanto cuidado como las costas."
+  },
+  "virginia": {
+   "titulo": "La Virginia de John Smith",
+   "autor": "John Smith",
+   "fecha": "1612, edición de 1624",
+   "lugar": "Bahía de Chesapeake",
+   "texto": "El capitán John Smith exploró la bahía de Chesapeake en barca y señaló con cruces hasta dónde había llegado. Más allá, todo es «por relación» de los indígenas.\nRecoge más de doscientos poblados nativos y el nombre del jefe Powhatan. Fue el mapa de referencia de la región durante medio siglo."
+  },
+  "selden": {
+   "titulo": "Mapa Selden",
+   "autor": "Anónimo",
+   "fecha": "h. 1620",
+   "lugar": "Mar de China Meridional",
+   "texto": "Una gran carta comercial china que muestra Asia oriental con las rutas de los juncos, con rumbos y distancias. El centro no es China, sino el mar.\nEstuvo siglos en un sótano de Oxford hasta que un historiador lo redescubrió en 2008. Prueba la intensidad del comercio marítimo asiático de la época."
+  },
+  "blaeu": {
+   "titulo": "El mundo de Blaeu",
+   "autor": "Willem Blaeu",
+   "fecha": "h. 1635",
+   "lugar": "Ámsterdam",
+   "texto": "El mapamundi más famoso de la edad de oro neerlandesa. Alrededor desfilan los planetas, los cuatro elementos, las estaciones y las siete maravillas.\nLos Blaeu fueron también cartógrafos de la Compañía de las Indias Orientales, con acceso a datos secretos. Su Atlas Maior fue el libro más caro del siglo XVII."
+  },
+  "tasman": {
+   "titulo": "Mapa Bonaparte de Tasman",
+   "autor": "Taller vinculado a Abel Tasman",
+   "fecha": "h. 1644",
+   "lugar": "Batavia",
+   "texto": "Resume los dos viajes de Abel Tasman y enseña por primera vez buena parte de Australia, con una enorme costa oriental en blanco.\nEstá dibujado sobre papel japonés muy fino. Se llama así porque perteneció al príncipe Roland Bonaparte. Una copia en mosaico decora la Biblioteca Mitchell de Sídney."
+  },
+  "hevelius": {
+   "titulo": "Mapa de la Luna",
+   "autor": "Johannes Hevelius",
+   "fecha": "1647",
+   "lugar": "Gdansk",
+   "texto": "Hevelius, cervecero y astrónomo, observó la Luna durante años desde el tejado de su casa y grabó él mismo las planchas de su Selenographia, el primer atlas lunar.\nDibujó también las zonas que solo se ven por la oscilación del satélite. Sus nombres, inspirados en la Tierra, casi no se usan: ganó el sistema de Riccioli."
+  },
+  "california": {
+   "titulo": "California como isla",
+   "autor": "Johannes Vingboons",
+   "fecha": "h. 1650",
+   "lugar": "Ámsterdam",
+   "texto": "Uno de los errores más duraderos de la cartografía. Los primeros exploradores ya sabían que California era una península, pero a partir de 1622 se copió como isla en cientos de mapas.\nEl jesuita Eusebio Kino demostró hacia 1700 que se podía ir a pie. Aun así, Fernando VI tuvo que zanjar el asunto con un decreto en 1747."
+  },
+  "teixeira": {
+   "titulo": "Topographia de la Villa de Madrid",
+   "autor": "Pedro Teixeira",
+   "fecha": "1656",
+   "lugar": "Madrid",
+   "texto": "Veinte hojas y casi tres metros de ancho para dibujar cada fachada, cada huerto y cada fuente del Madrid de Felipe IV. El cartógrafo portugués Pedro Teixeira lo levantó y se grabó en Amberes.\nPuedes superponerlo a la ciudad actual en el comparador: el trazado del centro es casi el mismo."
+  },
+  "castello": {
+   "titulo": "Plano Castello de Nueva Ámsterdam",
+   "autor": "Según Jacques Cortelyou",
+   "fecha": "1660",
+   "lugar": "Nueva York",
+   "texto": "El único plano detallado que queda de Nueva Ámsterdam, la colonia neerlandesa que cuatro años después pasó a llamarse Nueva York.\nLa muralla del norte es hoy Wall Street, y el canal central, Broad Street. Cosme III de Médici compró esta copia y la guardó en su villa de Castello, cerca de Florencia, donde apareció en 1900."
+  },
+  "cellarius": {
+   "titulo": "El sistema de Copérnico",
+   "autor": "Andreas Cellarius",
+   "fecha": "1660",
+   "lugar": "Ámsterdam",
+   "texto": "De la Harmonia Macrocosmica, uno de los atlas celestes más admirados. Presenta juntos los sistemas de Ptolomeo, Tycho Brahe y Copérnico, sin tomar partido de forma abierta.\nEn esta lámina, el Sol ocupa el centro y la Tierra gira a su alrededor, menos de treinta años después de la condena de Galileo."
+  },
+  "vientos": {
+   "titulo": "Mapa de los vientos",
+   "autor": "Edmond Halley",
+   "fecha": "1686",
+   "lugar": "Océanos tropicales",
+   "texto": "Considerado el primer mapa meteorológico. Halley reunió observaciones de marinos, y las suyas propias en Santa Elena, para mostrar los vientos alisios y los monzones.\nCada trazo tiene un extremo grueso y otro fino que indican de dónde sopla. Intentó además explicar la causa: el calor del Sol."
+  },
+  "halley": {
+   "titulo": "Declinación magnética del Atlántico",
+   "autor": "Edmond Halley",
+   "fecha": "1701",
+   "lugar": "Océano Atlántico",
+   "texto": "El mismo Halley del cometa mandó un barco en una de las primeras expediciones puramente científicas para medir cuánto se desvía la brújula del norte verdadero.\nUnió con líneas los puntos de igual desviación. De esa idea, las isolíneas, descienden las curvas de nivel, las isobaras y las isotermas."
+  },
+  "turgot": {
+   "titulo": "Plano de Turgot",
+   "autor": "Louis Bretez",
+   "fecha": "1739",
+   "lugar": "París",
+   "texto": "París dibujado casa por casa, con sus ventanas, en una vista oblicua que ya estaba pasada de moda. El preboste Turgot quería promocionar la ciudad, y a Bretez se le permitió entrar en palacios y conventos durante dos años.\nSon veinte láminas que juntas pasan de los tres metros de ancho."
+  },
+  "nolli": {
+   "titulo": "Plano de Roma",
+   "autor": "Giambattista Nolli",
+   "fecha": "1748",
+   "lugar": "Roma",
+   "texto": "Nolli pintó de negro los edificios privados y dejó en blanco no solo las calles, sino también el interior de iglesias, patios y pórticos. El resultado muestra la ciudad como un espacio público continuo.\nEra tan exacto que se siguió usando hasta los años setenta del siglo XX, y los arquitectos aún aprenden con él."
+  },
+  "mitchell": {
+   "titulo": "Mapa de Mitchell",
+   "autor": "John Mitchell",
+   "fecha": "1755",
+   "lugar": "América del Norte",
+   "texto": "Mitchell era médico y botánico, y este fue prácticamente su único mapa. Lo hizo para alertar a Londres del avance francés.\nEn 1783 se desplegó sobre la mesa de París para fijar las fronteras de Estados Unidos. Sus errores provocaron disputas durante décadas, y todavía se ha citado en pleitos del siglo XX."
+  },
+  "cassini": {
+   "titulo": "París en el mapa de Cassini",
+   "autor": "César-François Cassini de Thury",
+   "fecha": "1756",
+   "lugar": "Francia",
+   "texto": "Primera hoja del primer mapa de un país entero basado en una triangulación completa. Cuatro generaciones de la familia Cassini trabajaron en él, y a los ingenieros a veces los recibían a pedradas en los pueblos.\nMuestra molinos, bosques, castillos y caminos. Puedes superponerlo a la Francia de hoy en el comparador."
+  },
+  "franklin": {
+   "titulo": "La corriente del Golfo",
+   "autor": "Benjamin Franklin y Timothy Folger",
+   "fecha": "h. 1769",
+   "lugar": "Atlántico Norte",
+   "texto": "Franklin dirigía el correo colonial y quería saber por qué los paquebotes ingleses tardaban semanas más que los balleneros. Su primo Timothy Folger, capitán en Nantucket, le dibujó la corriente.\nLos capitanes británicos ignoraron el consejo. El ejemplar impreso se dio por perdido hasta que apareció en París a finales de los años setenta."
+  },
+  "lopez": {
+   "titulo": "Mapa general de España",
+   "autor": "Tomás López",
+   "fecha": "1770 y ediciones posteriores",
+   "lugar": "España",
+   "texto": "Tomás López levantó el mapa de España sin salir apenas de Madrid: enviaba cuestionarios a los párrocos y combinaba sus respuestas y croquis con mapas anteriores.\nLa exactitud era desigual, pero sus cartas provinciales fueron las mejores disponibles hasta las de Francisco Coello, a mediados del siglo XIX. Las respuestas de los curas son hoy un tesoro para los historiadores."
+  },
+  "cook": {
+   "titulo": "Nueva Zelanda",
+   "autor": "James Cook",
+   "fecha": "1769-1770, publicado en 1772",
+   "lugar": "Nueva Zelanda",
+   "texto": "James Cook rodeó las dos islas en seis meses y dibujó casi cuatro mil kilómetros de costa. Demostró que no formaban parte de un continente austral.\nSolo cometió dos errores importantes: tomó la península de Banks por una isla y la isla Stewart por una península. Algunas de sus cartas siguieron en uso durante más de un siglo."
+  },
+  "humboldt": {
+   "titulo": "Geografía de las plantas",
+   "autor": "Alexander von Humboldt y Aimé Bonpland",
+   "fecha": "1807",
+   "lugar": "Chimborazo, Ecuador",
+   "texto": "Humboldt subió casi hasta la cima del Chimborazo, que entonces se creía la montaña más alta del mundo, y resumió el viaje en este corte: cada planta aparece a la altura en la que vive.\nEn las columnas laterales anotó presión, temperatura, color del cielo y cultivos. Es la naturaleza entendida como un sistema en una sola imagen."
+  },
+  "gerrymander": {
+   "titulo": "El Gerry-mander",
+   "autor": "Atribuido a Elkanah Tisdale",
+   "fecha": "1812",
+   "lugar": "Massachusetts",
+   "texto": "El gobernador Elbridge Gerry firmó un reparto de distritos electorales retorcido para favorecer a su partido. Un dibujante le añadió alas, garras y cabeza, y alguien lo llamó salamandra: Gerry-mander.\nLa palabra gerrymandering quedó en inglés para siempre, y la práctica también."
+  },
+  "lewis": {
+   "titulo": "El viaje de Lewis y Clark",
+   "autor": "William Clark y Samuel Lewis",
+   "fecha": "1814",
+   "lugar": "Oeste de Estados Unidos",
+   "texto": "El primer mapa fiable del oeste de Norteamérica, fruto de una expedición de más de dos años hasta el Pacífico. Clark calculó el recorrido a ojo con un margen de error muy pequeño.\nMostró que no había un paso fácil por agua entre los dos océanos: en medio estaban las Montañas Rocosas. Gran parte de la información la dieron los pueblos indígenas."
+  },
+  "smith": {
+   "titulo": "El mapa que cambió la geología",
+   "autor": "William Smith",
+   "fecha": "1815",
+   "lugar": "Inglaterra y Gales",
+   "texto": "Hijo de un herrero y agrimensor de canales, William Smith vio que las capas de roca se repiten siempre en el mismo orden y se reconocen por sus fósiles. Tardó unos quince años en recorrer el país.\nEs el primer mapa geológico detallado de una nación. Otros lo plagiaron y Smith acabó en la cárcel por deudas; el reconocimiento le llegó al final de su vida."
+  },
+  "isotermas": {
+   "titulo": "Las líneas del calor",
+   "autor": "William Channing Woodbridge",
+   "fecha": "1823",
+   "lugar": "El mundo",
+   "texto": "Alexander von Humboldt propuso en 1817 unir los lugares con la misma temperatura media. Woodbridge convirtió la idea en un mapa escolar que relacionaba clima y cultivos.\nLas líneas no siguen los paralelos: Europa occidental es mucho más templada que América a la misma latitud."
+  },
+  "ino": {
+   "titulo": "El Japón de Inō Tadataka",
+   "autor": "Inō Tadataka",
+   "fecha": "1800-1821",
+   "lugar": "Japón",
+   "texto": "Inō era un comerciante de sake jubilado que empezó a estudiar astronomía pasados los cincuenta. A los cincuenta y cinco salió a medir la costa de Japón a pie, y siguió unos diecisiete años.\nSus discípulos terminaron el mapa en 1821. Era tan preciso que marinos británicos lo adoptaron décadas después al comprobar que no podían mejorarlo."
+  },
+  "maury": {
+   "titulo": "Mapa de las ballenas",
+   "autor": "Matthew Fontaine Maury",
+   "fecha": "1851",
+   "lugar": "El océano",
+   "texto": "Maury, oficial de la marina estadounidense, extrajo de miles de cuadernos de bitácora dónde y cuándo se avistaban ballenas y lo convirtió en un mapa para balleneros.\nCon el mismo método trazó vientos y corrientes que ahorraban semanas de viaje. Fue uno de los primeros grandes proyectos de análisis masivo de datos."
+  },
+  "snow": {
+   "titulo": "El mapa del cólera",
+   "autor": "John Snow",
+   "fecha": "1854",
+   "lugar": "Soho, Londres",
+   "texto": "Cada barra negra es una muerte. El médico John Snow situó las víctimas del brote de Broad Street y mostró que se agrupaban en torno a una bomba de agua, cuando casi todos culpaban al mal aire.\nLas excepciones reforzaban la idea: los trabajadores de la cervecería vecina, que no bebían de esa bomba, apenas enfermaron. Es una pieza fundacional de la epidemiología."
+  },
+  "cerda": {
+   "titulo": "El Ensanche de Barcelona",
+   "autor": "Ildefons Cerdà",
+   "fecha": "1859",
+   "lugar": "Barcelona",
+   "texto": "Cerdà imaginó una ciudad igualitaria: manzanas de 113 metros con las esquinas cortadas para que girase el tranvía, edificios solo en dos lados y jardines en medio. Estudió antes cómo vivían y morían los obreros.\nEl Gobierno lo impuso contra el proyecto preferido por el Ayuntamiento. La trama se construyó, pero los jardines se llenaron de edificios."
+  },
+  "minard": {
+   "titulo": "La marcha de Napoleón sobre Moscú",
+   "autor": "Charles Joseph Minard",
+   "fecha": "1869",
+   "lugar": "Rusia",
+   "texto": "La franja clara es el ejército que entra en Rusia en 1812; la negra, el que vuelve. Su anchura equivale al número de soldados: 422.000 al cruzar el Niemen, 10.000 al regresar.\nAbajo, la temperatura de la retirada. Minard, ingeniero jubilado, resumió en un solo gráfico seis variables, y lo hizo contra la guerra."
+  },
+  "india": {
+   "titulo": "La Gran Triangulación de la India",
+   "autor": "Survey of India",
+   "fecha": "Siglo XIX",
+   "lugar": "India",
+   "texto": "Desde 1802, equipos con teodolitos de media tonelada cubrieron el subcontinente con una cadena de triángulos, desde el extremo sur hasta el Himalaya. Fue una de las mayores empresas científicas de su siglo, y costó muchas vidas.\nEn 1852, los cálculos de Radhanath Sikdar indicaron que el pico XV era el más alto del mundo. Lo llamaron Everest."
+  },
+  "rose": {
+   "titulo": "El pulpo ruso",
+   "autor": "Fred W. Rose",
+   "fecha": "1877",
+   "lugar": "Europa",
+   "texto": "Mapa satírico publicado durante la guerra ruso-turca. Rusia es un pulpo que estira los tentáculos hacia Turquía, Persia y Polonia; Alemania es el emperador, y España duerme de espaldas.\nTuvo tanto éxito que el pulpo se convirtió en un tópico de la propaganda: después sirvió para dibujar casi a cualquier enemigo."
+  },
+  "africa1885": {
+   "titulo": "África en vísperas del reparto",
+   "autor": "Editorial alemana",
+   "fecha": "Marzo de 1885",
+   "lugar": "África",
+   "texto": "Impreso justo después de la Conferencia de Berlín, donde las potencias europeas acordaron las reglas para ocupar África sin invitar a ningún africano.\nLos colores todavía bordean la costa y el interior está casi libre. Treinta años después solo Etiopía y Liberia seguían siendo independientes, y muchas fronteras actuales vienen de aquel reparto."
+  },
+  "imperio": {
+   "titulo": "El Imperio británico",
+   "autor": "Walter Crane",
+   "fecha": "1886",
+   "lugar": "El mundo",
+   "texto": "El mapa más célebre de la propaganda imperial, con las posesiones británicas en rosa. Mercator hace que Canadá parezca aún mayor.\nLo decoró Walter Crane, que era socialista. En el borde superior, las figuras femeninas sostienen las palabras Libertad, Fraternidad y Federación, y a algunos les parece una crítica escondida."
+  },
+  "booth": {
+   "titulo": "La pobreza de Londres",
+   "autor": "Charles Booth",
+   "fecha": "1889",
+   "lugar": "Londres",
+   "texto": "Booth, un naviero rico, dudaba de las cifras de pobreza que se publicaban y pagó un estudio calle por calle. Encontró más pobreza de la denunciada: cerca de un tercio de la población.\nCada color es una clase social, del amarillo de los ricos al negro de lo que él llamaba «clase más baja, viciosa». Su estudio ayudó a impulsar las primeras pensiones públicas."
+  },
+  "marshall": {
+   "titulo": "Carta de varas de las islas Marshall",
+   "autor": "Navegantes marshaleses",
+   "fecha": "Siglo XIX o XX",
+   "lugar": "Micronesia",
+   "texto": "Un mapa sin papel. Las varas curvas representan cómo se dobla el oleaje al rodear una isla, y las conchas pueden marcar las islas.\nNo se llevaba a bordo: se memorizaba en tierra, y después el navegante sentía el cruce de las olas en el casco de la canoa. Cada autor tenía su propio código."
+  },
+  "metro": {
+   "titulo": "El metro de Londres antes de Beck",
+   "autor": "Underground Electric Railways",
+   "fecha": "1908",
+   "lugar": "Londres",
+   "texto": "El primer mapa que presentó las líneas de varias compañías como una sola red, con la palabra Underground en común. Todavía sigue la geografía real, con el centro apretado y las afueras lejísimos.\nEn 1931, el delineante Harry Beck propuso olvidar las distancias y ordenar las líneas como un circuito eléctrico. Casi todos los metros del mundo lo imitaron."
+  },
+  "sykes": {
+   "titulo": "El acuerdo Sykes-Picot",
+   "autor": "Mark Sykes y François Georges-Picot",
+   "fecha": "1916",
+   "lugar": "Oriente Próximo",
+   "texto": "El mapa firmado en secreto con el que Reino Unido y Francia se repartieron las provincias árabes del Imperio otomano en plena guerra: zona A para Francia, zona B para los británicos.\nContradecía lo prometido a los árabes. Los bolcheviques lo publicaron en 1917. Las fronteras definitivas fueron otras, pero su nombre sigue siendo símbolo del reparto."
+  },
+  "tharp": {
+   "titulo": "El fondo de los océanos",
+   "autor": "Marie Tharp, Bruce Heezen y Heinrich Berann",
+   "fecha": "1977",
+   "lugar": "Los océanos",
+   "texto": "Marie Tharp no podía embarcar por ser mujer, así que dibujaba con los datos de sonda que traían otros. En 1952 vio un valle en medio del Atlántico: allí se separaba la corteza terrestre.\nHeezen despachó la idea como «cosas de chicas». Era la dorsal oceánica, una prueba decisiva de la deriva de los continentes. El pintor Heinrich Berann le dio forma a su mapa."
+  },
+  "jambudvipa": {
+   "titulo": "Jambudvipa, el mundo jaina",
+   "autor": "Anónimo",
+   "fecha": "Siglos XVIII-XIX",
+   "lugar": "India occidental",
+   "texto": "Un mapa del universo habitado según el jainismo. En el centro se alza el monte Meru y alrededor se alternan continentes y océanos en anillos perfectos.\nLos ríos se ordenan con una simetría exacta. No describe un territorio que se pueda recorrer, sino el lugar del ser humano en el cosmos."
+  }
+ }
+}

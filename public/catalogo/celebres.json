@@ -1,0 +1,590 @@
+{
+"babilonia": {
+"img": "9/9e/Babylonian_Map_of_the_World%2C_700-500_BC.jpg",
+"w": 2857,
+"h": 3777,
+"lic": "cc0",
+"cred": "Gary Todd"
+},
+"turin": {
+"img": "e/ed/Turin_Papyrus_%28geological_map%29_-_Museo_Egizio_Turin_C_1879_1969_1899_p01.jpg",
+"w": 15000,
+"h": 2712,
+"lic": "cc0",
+"cred": ""
+},
+"eratostenes": {
+"img": "9/9d/Bunbury_Vol_1_Map_10_Eratosthenes_p_660.jpg",
+"w": 2383,
+"h": 1610,
+"lic": "pd",
+"cred": "Edward Bunbury"
+},
+"peutinger": {
+"img": "e/e9/Tabula_Peutingeriana_-_Miller.jpg",
+"w": 46380,
+"h": 2953,
+"lic": "pd",
+"cred": "Konrad Miller; Castorius (1887)"
+},
+"madaba": {
+"img": "8/8f/Madaba_Map_reproduction.jpg",
+"w": 2822,
+"h": 1850,
+"lic": "by-sa 3.0",
+"cred": "Bernard Gagnon"
+},
+"ptolomeo": {
+"img": "f/f0/Claudius_Ptolemy-_The_World.jpg",
+"w": 8073,
+"h": 5813,
+"lic": "pd",
+"cred": "Ptolemy · Jacobus Angelus, translator"
+},
+"isidoro": {
+"img": "3/36/Diagrammatic_T-O_map_-_Etymologies_%28early_13th_C%29%2C_f.99v_-_BL_Add_MS_22797.jpg",
+"w": 1479,
+"h": 1645,
+"lic": "cc0",
+"cred": ""
+},
+"beato": {
+"img": "8/8a/Mapamundi%2C_Beato_da_Catedral_de_El_Burgo_de_Osma.jpg",
+"w": 1920,
+"h": 1280,
+"lic": "pd",
+"cred": "Beato de Liebana"
+},
+"dunhuang": {
+"img": "4/42/Dunhuang_star_map.jpg",
+"w": 2128,
+"h": 2136,
+"lic": "pd",
+"cred": "Brian J. Ford|Publisher=Oxford University Press|Year=1993|ID= Category:Dunhuang "
+},
+"yujitu": {
+"img": "f/f0/Yu_ji_tu._LOC_gm71005080.jpg",
+"w": 9849,
+"h": 10117,
+"lic": "pd",
+"cred": ""
+},
+"idrisi": {
+"img": "2/21/Tabula_Rogeriana_1929_copy_by_Konrad_Miller.jpg",
+"w": 12999,
+"h": 5958,
+"lic": "pd",
+"cred": "Konrad Miller"
+},
+"kashgari": {
+"img": "0/01/Mahmud_al-Kashgari_map.jpg",
+"w": 1488,
+"h": 1361,
+"lic": "by-sa 3.0",
+"cred": "Maytham Mahdipoor"
+},
+"psalterio": {
+"img": "b/bb/Psalter_World_Map%2C_c.1265.jpg",
+"w": 3791,
+"h": 5496,
+"lic": "pd",
+"cred": ""
+},
+"pisana": {
+"img": "b/bb/Carte_Pisane_Portolan.jpg",
+"w": 3481,
+"h": 1848,
+"lic": "pd",
+"cred": ""
+},
+"hereford": {
+"img": "4/48/Hereford-Karte.jpg",
+"w": 4606,
+"h": 5355,
+"lic": "pd",
+"cred": ""
+},
+"ebstorf": {
+"img": "c/c4/Ebstorfer_Weltkarte_2.jpg",
+"w": 7849,
+"h": 7798,
+"lic": "pd",
+"cred": ""
+},
+"opicinus": {
+"img": "b/bf/Opicinus_de_Canistris_World_Map%2C_1296-1300.jpg",
+"w": 7169,
+"h": 4176,
+"lic": "pd",
+"cred": "Opicinus de Canistris"
+},
+"gough": {
+"img": "0/00/Gough_Kaart_%28hoge_resolutie%29.jpg",
+"w": 12224,
+"h": 6021,
+"lic": "pd",
+"cred": ""
+},
+"cresques": {
+"img": "3/35/1375_Atlas_Catalan_Abraham_Cresques.jpg",
+"w": 11811,
+"h": 3850,
+"lic": "pd",
+"cred": "Abraham Cresques"
+},
+"kangnido": {
+"img": "1/1d/GeneralMapOfDistancesAndHistoricCapitals.jpg",
+"w": 3493,
+"h": 2814,
+"lic": "pd",
+"cred": "Kim Sahyung, Lee Moo, Lee Hui"
+},
+"vinland": {
+"img": "d/dd/Vinland_Map_HiRes.jpg",
+"w": 3038,
+"h": 2103,
+"lic": "pd",
+"cred": "Yale University Press"
+},
+"framauro": {
+"img": "1/1b/FraMauroDetailedMap.jpg",
+"w": 5000,
+"h": 5000,
+"lic": "pd",
+"cred": "Piero Falchetta"
+},
+"martellus": {
+"img": "4/4d/Martellus_world_map.jpg",
+"w": 2169,
+"h": 1501,
+"lic": "pd",
+"cred": "Ptolemy (Κλαύδιος Πτολεμαῖος, Claudius Ptolemaeus)"
+},
+"behaim": {
+"img": "6/61/Martin_Behaim_Erdapfel.jpg",
+"w": 2144,
+"h": 3608,
+"lic": "by-sa 3.0",
+"cred": "Vitold Muratov"
+},
+"cosa": {
+"img": "4/4a/1500_map_by_Juan_de_la_Cosa_rotated.jpg",
+"w": 2127,
+"h": 1163,
+"lic": "pd",
+"cred": "Juan de la Cosa"
+},
+"cantino": {
+"img": "9/9c/Cantino_planisphere_%281502%29.jpg",
+"w": 10643,
+"h": 4998,
+"lic": "pd",
+"cred": "anonymous Portuguese (1502)"
+},
+"imola": {
+"img": "8/85/Leonardo_da_Vinci_-_Plan_of_Imola_-_Google_Art_Project.jpg",
+"w": 6164,
+"h": 4545,
+"lic": "pd",
+"cred": ""
+},
+"waldseemuller": {
+"img": "c/c0/Waldseemuller_map_2.jpg",
+"w": 13708,
+"h": 7590,
+"lic": "pd",
+"cred": "Martin Waldseemüller"
+},
+"piri": {
+"img": "7/70/Piri_reis_world_map_01.jpg",
+"w": 1964,
+"h": 2619,
+"lic": "pd",
+"cred": "Piri Reis"
+},
+"durero": {
+"img": "e/e6/Albrecht_Durer_The_Northern_Celestial_Hemisphere_1515_NGA_43181_fr.jpg",
+"w": 3588,
+"h": 3822,
+"lic": "by-sa 4.0",
+"cred": "étudiant (translation in French)"
+},
+"utopia": {
+"img": "2/29/Thomas_More_Utopia_November_1518_Vtopiae_Insvla_%28The_Folger_Shakespeare_Library%29.jpg",
+"w": 2472,
+"h": 3252,
+"lic": "by-sa 4.0",
+"cred": "The Folger Shakespeare Library"
+},
+"miller": {
+"img": "4/46/Brazil_16thc_map.jpg",
+"w": 14028,
+"h": 9829,
+"lic": "pd",
+"cred": "Lopo Homem (mapmakers), and António de Holanda (miniaturist)"
+},
+"tenochtitlan": {
+"img": "c/c3/Map_of_Tenochtitlan%2C_1524.jpg",
+"w": 3029,
+"h": 1931,
+"lic": "pd",
+"cred": "Friedrich Peypus (1485–1534), probably after drawing made by one of Cortez' men."
+},
+"ribero": {
+"img": "7/74/Map_Diego_Ribero_1529.jpg",
+"w": 4048,
+"h": 1736,
+"lic": "pd",
+"cred": "Diego Ribero and William Griggs."
+},
+"cartamarina": {
+"img": "e/ea/Carta_Marina.jpeg",
+"w": 5016,
+"h": 3715,
+"lic": "pd",
+"cred": "Olaus Magnus"
+},
+"uppsala": {
+"img": "a/ad/Mapa_de_Uppsala.jpg",
+"w": 5524,
+"h": 3758,
+"lic": "by-sa 4.0",
+"cred": "Macabeo33"
+},
+"escorial": {
+"img": "f/f2/Mapa_de_Alonso_de_Santa_Cruz._Atlas_de_El_Escorial_%28c._1538-1554%29.jpg",
+"w": 1453,
+"h": 1302,
+"lic": "pd",
+"cred": "Alonso de Santa Cruz"
+},
+"mercator": {
+"img": "4/4b/Mercator_1569_world_map_composite.jpg",
+"w": 5433,
+"h": 3450,
+"lic": "pd",
+"cred": "Gerardus Mercator"
+},
+"ortelius": {
+"img": "e/e2/OrteliusWorldMap1570.jpg",
+"w": 5816,
+"h": 3961,
+"lic": "pd",
+"cred": "Abraham Ortelius"
+},
+"europaregina": {
+"img": "e/e6/Europa_regina_by_Sebastian_M%C3%BCnster.jpg",
+"w": 4512,
+"h": 7212,
+"lic": "pd",
+"cred": "Sebastian Munster"
+},
+"trebol": {
+"img": "4/47/1581_Clover_Leaf_World_Map_by_Heinrich_Buenting.jpg",
+"w": 8638,
+"h": 6628,
+"lic": "pd",
+"cred": "Heinrich Bünting"
+},
+"hispaniae": {
+"img": "9/9e/Regni_Hispaniae_post_omnium_editiones_locupletissima_descriptio_-_btv1b8442269g_%282_of_2%29.jpg",
+"w": 9300,
+"h": 7429,
+"lic": "pd",
+"cred": ""
+},
+"bufon": {
+"img": "4/42/Fool%27s_Cap_Map_of_the_World.jpg",
+"w": 4000,
+"h": 3056,
+"lic": "pd",
+"cred": "Epichtonius Cosmopolites (pseudonym)"
+},
+"ricci": {
+"img": "7/71/Kunyu_Wanguo_Quantu_%28%E5%9D%A4%E8%BC%BF%E8%90%AC%E5%9C%8B%E5%85%A8%E5%9C%96%29.jpg",
+"w": 11726,
+"h": 5266,
+"lic": "pd",
+"cred": "Matteo Ricci"
+},
+"leo": {
+"img": "3/36/Leo_Belgicus.jpg",
+"w": 3536,
+"h": 2720,
+"lic": "pd",
+"cred": ""
+},
+"champlain": {
+"img": "c/c3/Samuel_de_Champlain_Carte_geographique_de_la_Nouvelle_France.jpg",
+"w": 10173,
+"h": 5834,
+"lic": "pd",
+"cred": ""
+},
+"virginia": {
+"img": "5/5e/Capt_John_Smith%27s_map_of_Virginia_1624.jpg",
+"w": 2520,
+"h": 1944,
+"lic": "pd",
+"cred": "William Hole (engraver, d. 1624)"
+},
+"selden": {
+"img": "7/7f/SeldenMap1624.jpg",
+"w": 1600,
+"h": 2260,
+"lic": "pd",
+"cred": ""
+},
+"blaeu": {
+"img": "5/5b/Willem_Blaeu_-_Nova_totius_terrarum_orbis_geographica_ac_hydrographica_tabula.png",
+"w": 6569,
+"h": 4936,
+"lic": "pd",
+"cred": "Willem and Johannes Blaeu"
+},
+"tasman": {
+"img": "0/0b/Tasman_Map_SLNSWSLNSW_FL19288478.jpg",
+"w": 10000,
+"h": 7756,
+"lic": "pd",
+"cred": "Unknown"
+},
+"hevelius": {
+"img": "c/ca/Hevelius_Map_of_the_Moon_1647.jpg",
+"w": 4244,
+"h": 3744,
+"lic": "pd",
+"cred": "Johannes Hevelius (1611–1687)"
+},
+"california": {
+"img": "7/75/California_island_Vinckeboons5.jpg",
+"w": 8359,
+"h": 5800,
+"lic": "pd",
+"cred": "Johannes Vingboons"
+},
+"teixeira": {
+"img": "a/a5/Teixeira_-_Topographia_de_la_Villa_de_Madrid_1656.jpg",
+"w": 2500,
+"h": 2004,
+"lic": "pd",
+"cred": "Pedro Teixeira"
+},
+"castello": {
+"img": "e/e7/CastelloPlanOriginal.jpg",
+"w": 2100,
+"h": 1398,
+"lic": "pd",
+"cred": "Jacques Cortelyou, General Governor of Nieuw Amsterdam at that time."
+},
+"cellarius": {
+"img": "2/2c/Cellarius_Harmonia_Macrocosmica_-_Scenographia_Systematis_Copernicani.jpg",
+"w": 2928,
+"h": 2469,
+"lic": "pd",
+"cred": "Andreas Cellarius"
+},
+"vientos": {
+"img": "a/a4/Edmond_Halley%27s_map_of_the_trade_winds%2C_1686.jpg",
+"w": 3323,
+"h": 1103,
+"lic": "pd",
+"cred": "Edmond Halley"
+},
+"halley": {
+"img": "1/1f/Halley_isogonic_1701.jpg",
+"w": 6640,
+"h": 7776,
+"lic": "pd",
+"cred": "London, [W. and J. Mount, and T. Page]"
+},
+"turgot": {
+"img": "b/b9/Turgot_map_of_Paris_-_Norman_B._Leventhal_Map_Center.jpg",
+"w": 35690,
+"h": 28030,
+"lic": "pd",
+"cred": ""
+},
+"nolli": {
+"img": "6/62/La_pianta_grande_di_Roma_%28The_Large_Plan_of_Rome%29%2C_also_known_as_The_Nolli_Map_by_Pietro_Campana%2C_Carlo_Nolli%2C_and_Rocco_Pozzi._Original_from_Yale_University_Art_Gallery._Digitally_enhanced_by_rawpixel._%2850622867563%29.jpg",
+"w": 6945,
+"h": 5764,
+"lic": "cc0",
+"cred": "Rawpixel Ltd"
+},
+"mitchell": {
+"img": "7/7b/Mitchell_Map-06full2.jpg",
+"w": 11686,
+"h": 8255,
+"lic": "pd",
+"cred": "John Mitchell (geographer)"
+},
+"cassini": {
+"img": "d/df/1756_%E2%80%93_Carte_des_Environs_de_Paris._Premi%C3%A8re_feuille%2C_dress%C3%A9e_par_Cassini.jpg",
+"w": 11168,
+"h": 8696,
+"lic": "by-sa 4.0",
+"cred": "César-François Cassini de Thury & Bourgoin"
+},
+"franklin": {
+"img": "a/ad/Franklin%27s_first_printed_chart_of_the_Gulf_Stream%2C_London_1769.jpg",
+"w": 3029,
+"h": 2392,
+"lic": "pd",
+"cred": "Benjamin Franklin and Timothy Folger"
+},
+"lopez": {
+"img": "8/81/Mapa_general_de_Espa%C3%B1a%2C_dedicado_al_serenissimo_de_Asturias..._-_por_Don_Tom%C3%A1s_L%C3%B3pez..._-_btv1b53226976f_%282_of_2%29.jpg",
+"w": 10390,
+"h": 7194,
+"lic": "pd",
+"cred": "López, Tomás (1730-1802). Cartographe"
+},
+"humboldt": {
+"img": "7/7e/Zentralbibliothek_Z%C3%BCrich_-_Ideen_zu_einer_Geographie_der_Pflanzen_nebst_einem_Naturgem%C3%A4lde_der_Tropenl%C3%A4nder_-_000012142.jpg",
+"w": 15051,
+"h": 10245,
+"lic": "pd",
+"cred": "Bonpland, Aimé, Arzt, Naturforscher, Entdeckungsreisender, Frankreich, 1773 - 18"
+},
+"gerrymander": {
+"img": "9/96/The_Gerry-Mander_Edit.png",
+"w": 1764,
+"h": 1847,
+"lic": "pd",
+"cred": "Elkanah Tisdale (1771-1835) (often falsely attributed to Gilbert Stuart)"
+},
+"lewis": {
+"img": "6/6c/Map_of_Lewis_and_Clark%27s_Track%2C_Across_the_Western_Portion_of_North_America%2C_published_1814.jpg",
+"w": 7000,
+"h": 3043,
+"lic": "pd",
+"cred": ""
+},
+"smith": {
+"img": "e/ef/%27Strata_of_England_and_Wales%27_The_William_Smith_Geological_Map_-_High_Resolution_YORYM_2004_25.jpg",
+"w": 7465,
+"h": 10555,
+"lic": "pd",
+"cred": "William Smith"
+},
+"isotermas": {
+"img": "7/71/Woodbridge_isothermal_chart3.jpg",
+"w": 3338,
+"h": 2413,
+"lic": "pd",
+"cred": "William Channing Woodbridge (Cartographer), Alexander von Humboldt (Author). Res"
+},
+"ino": {
+"img": "9/98/Map_of_Kyushu%2C_Large_scale%2C_No._7%2C_by_Ino_Tadataka%2C_Edo_period%2C_1800s_AD%2C_color_on_paper_-_Tokyo_National_Museum_-_Ueno_Park%2C_Tokyo%2C_Japan_-_DSC09023.jpg",
+"w": 5428,
+"h": 2919,
+"lic": "pd",
+"cred": "Daderot"
+},
+"maury": {
+"img": "4/47/1851_Whale_chart_by_Matthew_Fontaine_Maury%2C_from_the_Digital_Commonwealth_-_commonwealth_x633f952x.jpg",
+"w": 10536,
+"h": 7472,
+"lic": "pd",
+"cred": "Matthew Fontaine Maury"
+},
+"snow": {
+"img": "2/27/Snow-cholera-map-1.jpg",
+"w": 20124,
+"h": 18877,
+"lic": "pd",
+"cred": "John Snow"
+},
+"cerda": {
+"img": "e/e3/Plano_de_los_alrededores_de_la_ciudad_de_Barcelona_y_proyecto_de_su_reforma_y_ensanche_-_%28Sign%C3%A9_Ildefonso_Cerda_%28Abril_1859%29%29_-_btv1b532454437.jpg",
+"w": 14398,
+"h": 9852,
+"lic": "pd",
+"cred": "Cerdà, Ildefons (1815-1876). Auteur du texte"
+},
+"minard": {
+"img": "2/29/Minard.png",
+"w": 2003,
+"h": 955,
+"lic": "pd",
+"cred": "Charles Minard (1781–1870)"
+},
+"india": {
+"img": "4/47/Index_chart_of_the_Great_Trigonometrical_Survey_of_India.jpg",
+"w": 8413,
+"h": 8344,
+"lic": "pd",
+"cred": "Office of the Trigonometrical Survey of India"
+},
+"rose": {
+"img": "1/1d/Serio-Comic_War_Map_For_The_Year_1877.jpg",
+"w": 9268,
+"h": 6946,
+"lic": "pd",
+"cred": "Fred W. Rose"
+},
+"africa1885": {
+"img": "b/b6/Afrika_Politische_Uebersicht_Maerz_1885.jpg",
+"w": 3000,
+"h": 2515,
+"lic": "pd",
+"cred": "Hermann Habenicht (1844-1917)"
+},
+"imperio": {
+"img": "6/65/Imperial_Federation%2C_Map_of_the_World_Showing_the_Extent_of_the_British_Empire_in_1886_%28levelled%29.jpg",
+"w": 9876,
+"h": 7346,
+"lic": "pd",
+"cred": "Walter Crane"
+},
+"booth": {
+"img": "9/95/Descriptive_map_of_London_poverty%2C_1889_Wellcome_L0074436.jpg",
+"w": 6320,
+"h": 5732,
+"lic": "by 4.0",
+"cred": ""
+},
+"marshall": {
+"img": "8/83/%28Marshall_Islands_stick_chart%2C_Mattang_type%29._LOC_2010586180.jpg",
+"w": 14174,
+"h": 11334,
+"lic": "pd",
+"cred": ""
+},
+"metro": {
+"img": "9/90/Tube_map_1908-2.jpg",
+"w": 1912,
+"h": 1524,
+"lic": "pd",
+"cred": ""
+},
+"sykes": {
+"img": "f/f9/MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg",
+"w": 3322,
+"h": 3225,
+"lic": "pd",
+"cred": "Royal Geographical Society (Map), Mark Sykes & François Georges-Picot (Annotatio"
+},
+"tharp": {
+"img": "0/08/%28Manuscript_painting_of_Heezen-Tharp_World_ocean_floor_map_by_Berann%29.jpg",
+"w": 6047,
+"h": 3494,
+"lic": "pd",
+"cred": "Berann, Heinrich C., Heezen, Bruce C., Tharp, Marie."
+},
+"jambudvipa": {
+"img": "f/f7/Jain_Cosmological_Map_of_the_Universe_-_Jambudvipa.jpg",
+"w": 12352,
+"h": 11517,
+"lic": "pd",
+"cred": "Anonymous"
+},
+"cook": {
+"img": "9/9f/Chart_of_New-Zealand%2C_explored_in_1769_and_1770_by_Lieut._I-_Cook%2C_Commander_of_His_Majesty%27s_Bark_Endeavour._Engrav%27d_by_I._%28IA_dr_chart-of-new-zealand-explored-in-1769-and-1770-by-lieut-i-cook-commande-00874054%29.jpg",
+"w": 5371,
+"h": 6908,
+"lic": "pd",
+"cred": "Cook, James, 1728-1779 :Hawkesworth, John, 1715?-1773 :Bayly, John Abraham, fl. "
+}
+}

@@ -1,0 +1,33 @@
+<div #canvas class="map-canvas"></div>
+
+<button class="map-selector" type="button" [class.selected]="active()" (click)="choose.emit()"
+  [attr.aria-label]="i18n.t('comparador.cambiar_n', { n: index() + 1 })" aria-haspopup="true">
+  <span class="map-number" aria-hidden="true">{{ index() + 1 }}</span>
+  <span class="map-title">
+    <strong>{{ entry().name }}</strong>
+    <small>{{ entryPeriod() || kind() }}</small>
+  </span>
+  <svg [lucideIcon]="ChevronDown" aria-hidden="true" />
+</button>
+
+@if (crosshair()) { <span class="crosshair" aria-hidden="true"></span> }
+
+@if (problem() || coverageMessage()) {
+  <div class="map-notice" role="status">
+    <svg [lucideIcon]="problem() ? TriangleAlert : MapPin" aria-hidden="true" />
+    <span>{{ problem() || coverageMessage() }}</span>
+    @if (entry().view && coverageMessage()) {
+      <button type="button" (click)="locate.emit()">{{ i18n.t('comparador.ir_cobertura') }}</button>
+    }
+  </div>
+}
+
+<aside class="map-credit" [attr.aria-label]="i18n.t('comparador.creditos_n', { n: index() + 1 })">
+  <a [href]="entry().reference" target="_blank" rel="noopener">{{ imageryCredits() || entry().credit }}</a>
+  @if (labels()) {
+    <a href="https://carto.com/attributions" target="_blank" rel="noopener">© OpenStreetMap · © CARTO</a>
+  }
+  @if (terrain()) {
+    <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen Terrain Tiles</a>
+  }
+</aside>
